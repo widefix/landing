@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Make your Ruby on Rails app 80x faster with SQL"
-modified: 2023-03-30 11:59:17 +0200
+modified: 2026-10-12 22:38:44 +0200
 description: "Maximize Ruby on Rails expertise. Take your applications to the next level with SQL. Learn about the importance of SQL for Rails experts. Discover how it can enhance performance and efficiency."
 tags: [sql, active_record, rails]
 featured_post: false

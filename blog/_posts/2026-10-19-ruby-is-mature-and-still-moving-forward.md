@@ -12,6 +12,7 @@ image_svg: ruby-mature-community.svg
 related_posts:
   - /ruby-wont-die-while-we-still-love-it/
   - /your-rails-app-still-works-is-it-still-supported/
+modified: 2026-10-21 22:40:57 +0200
 ---
 
 I recently read the [2026 Ruby on Rails Community Survey](https://railsdeveloper.com/survey/2026), and it left me feeling optimistic.

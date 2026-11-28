@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Rails migration for belongs_to association with a custom table name"
-modified: 2020-02-16 00:41:06 +0300
+modified: 2026-10-12 22:33:23 +0200
 description: "Write a Rails migration for a belongs_to association with a different column name or a custom table name."
 tags: [ruby, rails, active_record, migrations]
 comments: true

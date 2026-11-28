@@ -2,7 +2,7 @@
 layout: post
 title: "Improve NextJS application performance"
 headline: "Learn how to improve the performance of a Next.js application"
-modified: 2023-05-24 18:23:56 +0200
+modified: 2026-10-12 22:38:44 +0200
 description: "Learn what you need to do in order to improve the performance of your Next.js application."
 tags: [performance]
 featured_post: false

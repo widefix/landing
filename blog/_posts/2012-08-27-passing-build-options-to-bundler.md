@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2012/08/27/passing-build-options-to-bundler/
+modified: 2026-10-12 22:23:35 +0200
 ---
 
 

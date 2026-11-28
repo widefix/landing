@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2012/03/02/do-not-give-name-test-for-your-models/
+modified: 2026-10-12 22:23:35 +0200
 ---
 
 

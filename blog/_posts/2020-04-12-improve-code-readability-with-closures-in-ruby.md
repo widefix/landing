@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Improve code readability with closures in Ruby"
-modified: 2020-04-12 00:41:06 +0300
+modified: 2026-10-12 22:33:23 +0200
 description: "Reduce Ruby code complexity with closures."
 tags: [ruby]
 comments: true

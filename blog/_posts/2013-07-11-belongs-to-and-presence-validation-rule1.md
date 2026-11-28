@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2013/07/11/belongs-to-and-presence-validation-rule1/
+modified: 2026-10-12 22:26:29 +0200
 ---
 
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Prevent account sharing with MFA"
 headline: "Prevent account sharing with MFA"
-modified: 2024-03-14 15:57:54 +0100
+modified: 2026-10-12 22:38:05 +0200
 description: "Learn how Multi-Factor Authentication (MFA) can help you prevent account sharing and unauthorized access to your data."
 tags: [rails-development, data-analysis]
 featured_post: false

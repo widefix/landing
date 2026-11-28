@@ -2,7 +2,7 @@
 layout: post
 title: "Trace Schema Changes and Run Migrations in Rails Console with ActualDbSchema"
 headline: "Trace Schema Changes and Run Migrations in Rails Console with ActualDbSchema"
-modified: 2025-02-06 12:37:00 +0400
+modified: 2026-10-12 22:38:05 +0200
 description: "Some description goes here."
 tags: [actual_db_schema, rails, rails-development, migrations]
 featured_post: false

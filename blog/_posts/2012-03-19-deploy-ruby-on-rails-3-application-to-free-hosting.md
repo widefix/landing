@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2012/03/19/deploy-ruby-on-rails-3-application-to-free-hosting/
+modified: 2026-10-12 22:23:35 +0200
 ---
 
 

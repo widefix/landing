@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2013/11/05/side-effect-of-boolean-parameters-in-ruby/
+modified: 2026-10-12 22:26:29 +0200
 ---
 
 

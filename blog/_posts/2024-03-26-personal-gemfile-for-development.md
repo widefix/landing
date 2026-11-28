@@ -2,7 +2,7 @@
 layout: post
 title: "Personal Gemfile for development"
 headline: "Customize your Gemfile for development"
-modified: 2024-03-26 16:04:28 +0100
+modified: 2026-10-12 22:38:05 +0200
 description: "Learn how to customize the Gemfile for your development comfort without forcing others to use your opinionated gems."
 tags: [bundler, ruby]
 featured_post: false

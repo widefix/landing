@@ -5,6 +5,7 @@ description: "Keep your FactoryGirl factories clean and consistent with built-in
 tags: [rails, factory_girl, rspec]
 share: true
 comments: true
+modified: 2026-10-12 22:29:47 +0200
 ---
 
 Using `FactoryGirl` may cause issues in tests when you have complicated database relationships. If you don't pay enough attention to integrity in your tests, you may get stuck with inconsistent data. The idea of this blog post is to show the problem and give a solution to avoid it in your work. It will also help some Ruby developers avoid this issue.

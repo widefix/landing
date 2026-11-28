@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2012/10/25/clean-up-controllers-with-inherited-resources/
+modified: 2026-10-12 22:26:29 +0200
 ---
 
 

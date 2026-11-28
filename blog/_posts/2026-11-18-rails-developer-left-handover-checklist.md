@@ -8,6 +8,7 @@ featured_post: false
 toc: true
 image: rails-handover-checklist.svg
 image_svg: rails-handover-checklist.svg
+modified: 2026-11-18 21:56:11 +0100
 ---
 
 When a developer leaves, I would start with two questions: can the business still operate the application, and who can safely release the next change? A repository alone does not answer either one.

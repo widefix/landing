@@ -2,7 +2,7 @@
 layout: post
 title: "ActualDbSchema v0.9.0: CI/CD Integration with Database-Stored Migrations"
 headline: "ActualDbSchema v0.9.0: CI/CD Integration with Database-Stored Migrations"
-modified: 2026-01-27 12:00:00 +0100
+modified: 2026-10-12 22:38:05 +0200
 description: "Enhanced CI/CD integration and database-stored migrations for consistent schema management across all environments."
 tags: [actual_db_schema, rails, rails-development, migrations]
 featured_post: false

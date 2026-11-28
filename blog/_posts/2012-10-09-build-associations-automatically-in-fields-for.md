@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2012/10/09/build-associations-automatically-in-fields-for/
+modified: 2026-10-12 22:26:29 +0200
 ---
 
 

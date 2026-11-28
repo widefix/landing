@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Move 35 GB of files from DB to AWS S3"
-modified: 2022-10-05 00:41:06 +0300
+modified: 2026-10-12 22:34:30 +0200
 description: "A practical example of how to move a large amount of files from DB to AWS S3."
 tags: [ruby, aws, s3]
 comments: true

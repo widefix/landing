@@ -2,7 +2,7 @@
 layout: post
 title: "AI Is Changing What I Can Afford to Focus On"
 headline: "AI Is Changing What I Can Afford to Focus On"
-modified: 2026-10-10 12:00:00 +0200
+modified: 2026-10-10 18:28:12 +0200
 description: "A client's leadership feedback came full circle at WideFix. A conversation with AI helped me turn it into team principles, clearer positioning, and work on our website."
 tags: [ai, leadership, entrepreneurship, software-development]
 featured_post: false

@@ -2,7 +2,7 @@
 layout: post
 title: "Ruby on Rails maintenance cost: what you can get from $1,500 a month"
 headline: "Budget for the work your existing Rails application needs"
-modified: 2026-11-17
+modified: 2026-11-18 00:23:46 +0100
 description: "Scope Rails maintenance from $1,500 a month, or a $3,000 shared team budget with a lead, second engineer and technical decisions delegated to WideFix."
 tags: [rails, maintenance, technical-ownership]
 featured_post: false

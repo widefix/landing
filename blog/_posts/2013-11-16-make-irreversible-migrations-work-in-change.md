@@ -9,6 +9,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2013/11/16/make-irreversible-migrations-work-in-change/
+modified: 2026-10-12 22:29:47 +0200
 ---
 
 

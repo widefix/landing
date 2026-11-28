@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Dry-struct use cases"
-modified: 2019-12-27 00:41:06 +0300
+modified: 2026-10-12 22:33:23 +0200
 description: "This post describes dry-struct and dry-schema use cases, such as serialization/deserialization of data objects, parameter contract implementation for form objects, code documentation, etc."
 tags: [ruby, rails, dry-struct, dry-schema, dry-types]
 comments: true

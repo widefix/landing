@@ -12,6 +12,7 @@ image_svg: kamal-migrations-before-cutover.svg
 related_posts:
   - /migrate-paperclip-to-activestorage-without-downtime/
   - /your-rails-app-still-works-is-it-still-supported/
+modified: 2026-10-21 22:40:57 +0200
 ---
 
 **For a separate Rails migration step before Kamal boots new application containers, use a before-boot hook, execute migrations from the exact image being deployed, and make sure the migration container receives the current environment.** That last requirement is where our implementation became interesting.

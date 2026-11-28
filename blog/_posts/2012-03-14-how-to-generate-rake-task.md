@@ -10,7 +10,7 @@ comments: true
 image: rake-task.jpg
 redirect_from:
   - /blog/2012/03/14/how-to-generate-rake-task/
-modified: 2026-10-11
+modified: 2026-10-12 22:59:43 +0200
 tested_with: "Rails 8.1.0 and Ruby 3.4.9"
 related_posts:
   - /do-you-test-your-rake-tasks/

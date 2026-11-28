@@ -11,6 +11,7 @@ featured_post: false
 image: stub-env-rspec-ai-instructions.jpg
 related_posts:
   - /ruby-and-rails-upgrade-personal-experience/
+modified: 2026-10-19 16:47:56 +0200
 ---
 
 While working with Codex on a Rails application, I noticed a familiar pattern in the generated specs: save an environment variable, change it, run the example, and restore the original value in an `ensure` block.

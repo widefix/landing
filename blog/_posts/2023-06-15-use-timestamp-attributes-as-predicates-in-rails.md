@@ -2,7 +2,7 @@
 layout: post
 title: "Use timestamps for predicates in Rails"
 headline: "Use timestamp attributes for predicates in Rails"
-modified: 2023-06-15 15:19:16 +0200
+modified: 2026-10-12 22:38:44 +0200
 description: "Discover the benefits of using timestamp columns over boolean fields in Ruby on Rails and learn a helpful technique for utilizing timestamp columns defined in a Rails application model as predicates."
 tags: [rails, active_record, DSL]
 featured_post: false

@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2013/08/06/do-you-test-your-rake-tasks/
+modified: 2026-10-12 22:26:29 +0200
 ---
 
 

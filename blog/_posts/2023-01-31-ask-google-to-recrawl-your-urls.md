@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Ask Google to recrawl your URLs"
-modified: 2023-01-31 10:01:28 +0100
+modified: 2026-10-12 22:37:21 +0200
 description: "Learn how to request Google to recrawl your URLs for better website indexing and improved search engine rankings. Follow our step-by-step guide for a successful recrawl."
 keywords: "ask google to recrawl,google scan,ask google to recrawl a link,ask google to recrawl my website,ask google to recrawl site,ask google to recrawl your urls,google search console,google search"
 image: crawler.png

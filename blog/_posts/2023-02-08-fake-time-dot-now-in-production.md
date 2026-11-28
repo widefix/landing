@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Fake Time.now in production"
-modified: 2023-02-08 13:59:03 +0100
+modified: 2026-10-12 22:37:21 +0200
 description: "Learn how to mimic the current time in production on a Rails server and debug your application. Discover techniques to set the time and date in production, as well as tips on how to simulate travel time. Get the most out of your Rails application in production with these helpful tips."
 tags: [rails, debug]
 featured_post: false

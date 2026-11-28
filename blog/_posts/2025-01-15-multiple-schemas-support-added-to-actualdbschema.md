@@ -2,7 +2,7 @@
 layout: post
 title: "Support for multiple schemas added to ActualDbSchema"
 headline: "Support for multiple schemas added to ActualDbSchema"
-modified: 2025-01-15 19:21:16 +0100
+modified: 2026-10-12 22:38:05 +0200
 description: "Some description goes here."
 tags: [actual_db_schema, rails, rails-development, migrations]
 featured_post: false

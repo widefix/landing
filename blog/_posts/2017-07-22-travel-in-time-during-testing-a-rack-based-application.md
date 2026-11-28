@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Travel in time while testing a Rails application"
-modified: 2017-07-22 00:41:06 +0300
+modified: 2026-10-12 22:31:23 +0200
 description: "How to test a Rails application when you need to change the current time repeatedly. In other words, how to travel in time without disrupting your operating system."
 tags: [rails, time travel, testing]
 comments: true

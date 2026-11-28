@@ -13,6 +13,7 @@ image_svg: rails-upgrade-route.svg
 related_posts:
   - /your-rails-app-still-works-is-it-still-supported/
   - /ruby-and-rails-upgrade-personal-experience/
+modified: 2026-10-25 18:18:55 +0100
 ---
 
 You have agreed that your Rails application needs an upgrade. The next question sounds straightforward: how much will it cost?

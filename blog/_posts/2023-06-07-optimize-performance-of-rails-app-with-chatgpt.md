@@ -2,7 +2,7 @@
 layout: post
 title: "Optimize Rails app performance with ChatGPT"
 headline: "See how good ChatGPT is at code refactoring or performance optimization"
-modified: 2023-06-07 18:30:34 +0200
+modified: 2026-10-12 22:38:44 +0200
 description: "Learn how to use ChatGPT in order to optimize your Rails app performance by code refactoring from Ruby to SQL."
 tags: [chatgpt, sql, postgresql, performance, active_record]
 featured_post: false

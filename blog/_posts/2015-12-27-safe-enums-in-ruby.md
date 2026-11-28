@@ -3,7 +3,7 @@ layout: post
 title: "Safe enums in Ruby"
 description: "An implementation of safe enums in Ruby. Why, and what for? Read this post about the
               mezuka/enum gem."
-modified: 2015-12-27 17:03:55 +0300
+modified: 2026-10-12 22:29:47 +0200
 tags: [ruby, gem]
 comments: true
 share: true

@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2013/04/29/parse-csv-with-column-names/
+modified: 2026-10-12 22:26:29 +0200
 ---
 
 

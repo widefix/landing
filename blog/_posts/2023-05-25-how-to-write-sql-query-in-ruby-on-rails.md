@@ -2,7 +2,7 @@
 layout: post
 title: "How to write an SQL query in Ruby on Rails"
 headline: "Essential knowledge for writing SQL in a Ruby on Rails app"
-modified: 2023-05-25 11:49:18 +0200
+modified: 2026-10-12 22:38:44 +0200
 description: "Learn how to write SQL in Ruby on Rails applications. Use that to speed up performance and advance your knowledge in software architecture."
 tags: [sql, postgresql, rails, rails-development, performance]
 featured_post: false

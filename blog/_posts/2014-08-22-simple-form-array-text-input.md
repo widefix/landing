@@ -5,6 +5,7 @@ description: "Use simple_form to generate an array of text fields. Add a custom 
 tags: [rails, simpleform, array, postgresql, text, input]
 share: true
 comments: true
+modified: 2026-10-12 22:29:47 +0200
 ---
 
 Since Rails 4 supports the PostgreSQL array type out of the box, it would be great to use it to receive an array of text fields from a client-side form (a collection of ZIP codes, for example) and pass it to a model. I love the [SimpleForm gem](https://github.com/plataformatec/simple_form) for generating forms in Rails, but it only lets you generate collections of radio buttons or checkboxes and unfortunately doesn't support this functionality. In this post, I will show how to solve the problem.

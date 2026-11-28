@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Fake signups: a threat to your business"
-modified: 2023-01-04 15:00:00 +0000
+modified: 2026-10-12 22:37:21 +0200
 description: "Learn why a sudden increase in new customers can pose a risk to your business and discover how to protect against fake signups. Find out how we successfully mitigated the impact of a signup spike in our Ruby on Rails application and kept our business running smoothly."
 tags: []
 comments: true

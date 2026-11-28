@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2014/03/25/skip-callbacks-in-tests/
+modified: 2026-10-12 22:29:47 +0200
 ---
 
 

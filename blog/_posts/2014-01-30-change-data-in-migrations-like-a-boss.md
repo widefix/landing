@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2014/01/30/change-data-in-migrations-like-a-boss/
+modified: 2026-10-13 12:08:35 +0200
 ---
 
 TL;DR: use the [migration_data](https://github.com/ka8725/migration_data) gem.

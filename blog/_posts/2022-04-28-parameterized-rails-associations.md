@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Parameterized Rails associations"
-modified: 2022-04-28 00:41:06 +0300
+modified: 2026-10-12 22:34:30 +0200
 description: "Figure out how to make Rails associations parameterized with some global subjects, such as the current user."
 tags: [ruby, rails]
 comments: true

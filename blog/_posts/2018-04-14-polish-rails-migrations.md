@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Polish Rails migrations"
-modified: 2018-04-14 00:41:06 +0300
+modified: 2026-10-12 22:31:23 +0200
 description: "Sometimes you need to rerun a new migration back and forth several times in a pull request after code changes, rebasing and so on. This gets annoying when the PR has many migrations and the one you're changing is in the middle of the history. This post offers a solution to relieve the pain."
 tags: [rails, migrations]
 comments: true

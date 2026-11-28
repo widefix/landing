@@ -14,6 +14,7 @@ image_svg: rails-migrations-git-branches.svg
 social_image: rails-migrations-git-branches-social.png
 social_image_width: 1200
 social_image_height: 630
+modified: 2026-10-25 17:38:45 +0100
 ---
 
 Git is very good at switching the files in your working directory. Your database lives outside that directory's version history, so it keeps its own state.

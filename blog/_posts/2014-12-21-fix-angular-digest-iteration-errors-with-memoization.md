@@ -5,6 +5,7 @@ description: "Memoize your methods in JavaScript to avoid Angular performance pr
 tags: [angular, javascript, errors]
 share: true
 comments: true
+modified: 2026-10-12 22:29:47 +0200
 ---
 Sometimes my Angular code failed with the exception **Error: 10 $digest() iterations reached. Aborting!**, and I had no idea what was going on until I got an explanation of how Angular's bindings work. In this article, I will share an idea for avoiding the problem and improving Angular application performance with memoization.
 

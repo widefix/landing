@@ -2,7 +2,7 @@
 layout: post
 title: "Smart route aliases in Rails"
 headline: "Smart route aliases in Rails"
-modified: 2023-12-19 18:00:50 +0100
+modified: 2026-10-12 22:37:21 +0200
 description: "Empower your marketing sites, landing pages, and any other web presence with intelligent URL redirection."
 tags: [rails, rails-development]
 featured_post: false

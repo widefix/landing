@@ -14,6 +14,7 @@ image_svg: rails-data-migrations.svg
 social_image: rails-data-migrations-social.png
 social_image_width: 1200
 social_image_height: 630
+modified: 2026-10-30 13:05:13 +0100
 ---
 
 Adding a column is usually the easy part. Deciding what belongs in it for the existing records takes more thought.

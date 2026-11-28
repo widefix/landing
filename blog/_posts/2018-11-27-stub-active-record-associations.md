@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Stub Rails ActiveRecord associations in your tests"
-modified: 2018-11-27 00:41:06 +0300
+modified: 2026-10-12 22:31:23 +0200
 description: "A technique for easily stubbing ActiveRecord associations to make your tests faster."
 tags: [rails, active_record, rspec]
 comments: true

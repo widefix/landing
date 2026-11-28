@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "An efficient algorithm to check date range overlap"
-modified: 2019-04-07 00:41:06 +0300
+modified: 2026-10-12 22:33:23 +0200
 description: "Do you need an efficient algorithm that checks whether a date range overlaps with a given set of date ranges? This article explains how to solve this problem with a subtle approach."
 tags: [postgresql, sql, ruby, rails, active_record]
 comments: true

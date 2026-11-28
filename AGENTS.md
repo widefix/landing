@@ -31,6 +31,7 @@ Apply these conventions when creating or editing pages in this repository.
 ## Blog articles
 
 - Write blog posts in `blog/_posts/` using the existing Jekyll front matter and article layout.
+- Whenever you change an existing blog post's content, set its `modified` front matter field to the current date and time in the format `YYYY-MM-DD HH:MM:SS +ZZZZ` (for example `2026-11-28 20:00:00 +0100`), adding the field if missing. Do not touch `date` or the filename. New posts need `modified` only if they are later edited.
 - Always connect articles to WideFix's business context: taking over existing Ruby on Rails applications, taking technical ownership, and providing ongoing maintenance. Explain the connection naturally through the article's topic, with concrete implications for application owners and teams.
 - Include a relevant paragraph about WideFix's work and a useful next step. Link to the appropriate existing service pages: `/ruby-on-rails-application-takeover`, `/ruby-on-rails-maintenance`, or `/legacy-ruby-on-rails-maintenance`. Do not invent service capabilities or force unrelated sales claims into the article.
 - Create an original, topic-specific SVG hero illustration for each new post, following the visual quality and composition of existing blog artwork. Store Jekyll blog illustrations under `blog/images/` and set `image_svg` in front matter. Include an accessible title and description, preserve the full composition, and check that the SVG renders.

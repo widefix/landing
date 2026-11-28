@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2012/11/06/pass-variables-to-javascript-in-rails-with-gon/
+modified: 2026-10-12 22:26:29 +0200
 ---
 
 

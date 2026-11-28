@@ -8,6 +8,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2013/10/03/how-to-test-state-machine-in-ruby/
+modified: 2026-10-12 22:29:47 +0200
 ---
 
 I could not find any worthwhile solution for testing a [state machine](https://github.com/pluginaweek/state_machine) with RSpec.

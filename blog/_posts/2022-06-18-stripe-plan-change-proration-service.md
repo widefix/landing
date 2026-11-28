@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Stripe plan change proration service"
-modified: 2022-06-18 00:41:06 +0300
+modified: 2026-10-12 22:34:30 +0200
 description: "A practical example of a Ruby service object that calculates Stripe plan change proration."
 tags: [stripe, ruby]
 keywords: "how to turn off prorate on stripe, stripe prorate, stripe prorate subscription, stripe subscription prorate, prorate stripe"

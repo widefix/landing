@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Unlocking the Power of ChatGPT with Ruby"
-modified: 2023-02-22 22:31:11 +0100
+modified: 2026-10-12 22:37:21 +0200
 description: "Get started with ChatGPT and Ruby with our beginner-friendly guide, designed to help you unlock the full potential of these powerful tools."
 tags: [ruby, chatgpt]
 featured_post: false

@@ -7,6 +7,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2012/04/28/how-to-deploy-redmine-to-heroku/
+modified: 2026-10-12 22:23:35 +0200
 ---
 
 

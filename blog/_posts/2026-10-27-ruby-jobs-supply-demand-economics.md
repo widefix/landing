@@ -12,6 +12,7 @@ image_svg: ruby-market-economics.svg
 related_posts:
   - /ruby-is-mature-and-still-moving-forward/
   - /your-rails-app-still-works-is-it-still-supported/
+modified: 2026-10-27 16:01:39 +0100
 ---
 
 My view of the Ruby job market starts with supply: more Ruby/Rails development capacity is available relative to the work employers are offering. That gives companies more choice and makes finding the next role harder for developers.

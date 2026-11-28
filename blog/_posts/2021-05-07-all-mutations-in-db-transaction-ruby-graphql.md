@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Easy solution to run all mutations in DB transactions"
-modified: 2021-05-17 00:41:06 +0300
+modified: 2026-10-12 22:34:30 +0200
 description: "Learn an easy solution to wrap all mutations in DB transactions using the graphql-ruby gem."
 tags: [ruby, graphql]
 comments: true

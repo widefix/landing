@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Rerun a stale migration in Rails"
-modified: 2022-05-06 00:41:06 +0300
+modified: 2026-10-12 22:34:30 +0200
 description: "Figure out how to apply a migration that has already run when the standard migration-related Rake tasks don't work."
 tags: [rails, migrations]
 image: rerun-stale-migration.jpg

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Conditional execution with a DSL in Ruby"
-modified: 2018-05-28 00:41:06 +0300
+modified: 2026-10-12 22:31:23 +0200
 description: "A how-to describing an alternative to the if clause in Ruby."
 tags: [ruby, dsl, if, clause, condition]
 comments: true

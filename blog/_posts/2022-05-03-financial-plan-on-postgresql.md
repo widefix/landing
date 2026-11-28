@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Financial plan on PostgreSQL"
-modified: 2022-05-03 00:41:06 +0300
+modified: 2026-10-12 22:34:30 +0200
 description: "See how to build a financial plan in pure SQL using a PostgreSQL database. Advance your SQL skills through a practical example."
 tags: [postgresql, sql]
 comments: true

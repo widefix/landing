@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Send Emails with SendGrid: A Step-by-Step Guide for Ruby on Rails Applications"
-modified: 2023-03-15 15:29:47 +0100
+modified: 2026-10-12 22:37:21 +0200
 description: "Learn how to easily send emails from your Ruby on Rails application using SendGrid. Our step-by-step guide will show you how to configure SendGrid and create a mailer class to send custom emails. Start sending personalized emails with ease!"
 tags: [rails, mailer]
 featured_post: false

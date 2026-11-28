@@ -2,7 +2,7 @@
 layout: post
 title: "Select unique latest grouped records from DB"
 headline: "Select unique latest grouped records from DB"
-modified: 2023-07-13 17:26:54 +0200
+modified: 2026-10-12 22:38:44 +0200
 description: "Learn a technique that allows you to build a recent records block in a Ruby on Rails application."
 tags: [sql, active_record]
 featured_post: false

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "WideFix Is Leaving Quite the Impression on the Web Development Industry"
-modified: 2022-10-21 00:41:06 +0300
+modified: 2026-10-12 22:37:21 +0200
 description: "We focus on making billing easier by building online payment solutions for companies."
 tags: [widefix, billing]
 comments: true

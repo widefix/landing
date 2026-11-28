@@ -5,7 +5,7 @@ description: "A solution for using the rescue_from DSL in a Rails application.
               Likewise in Rails controllers we have a useful functionality to
               catch exceptions with rescue_from in order to change the default
               behavior, it's too easy to obtain it for any other type of a Ruby object in Rails applications."
-modified: 2017-01-19 22:53:20 +0100
+modified: 2026-10-12 22:31:23 +0200
 tags: [rails, rescue_from, exceptions, DSL]
 comments: true
 share: true

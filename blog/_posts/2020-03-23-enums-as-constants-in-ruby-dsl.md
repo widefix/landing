@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Enums as constants in Ruby DSL"
-modified: 2020-03-23 00:41:06 +0300
+modified: 2026-10-12 22:33:23 +0200
 description: "The post provides a DSL that allows enum definitions as constants."
 tags: [ruby, enums, DSL]
 comments: true

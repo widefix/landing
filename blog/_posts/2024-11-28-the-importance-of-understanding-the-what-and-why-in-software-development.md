@@ -2,7 +2,7 @@
 layout: post
 title: "The Importance of Understanding the What and Why in Software Development"
 headline: "The Importance of Understanding the What and Why in Software Development"
-modified: 2024-11-28 18:24:48 +0100
+modified: 2026-10-12 22:38:05 +0200
 description: "Some description goes here."
 tags: ["growing", "software development"]
 featured_post: false

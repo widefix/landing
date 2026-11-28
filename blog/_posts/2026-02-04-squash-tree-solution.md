@@ -2,7 +2,7 @@
 layout: post
 title: "Squash-tree: Preserve and Inspect Squash History Without Fighting Git"
 headline: "Squash-tree: Preserve and Inspect Squash History Without Fighting Git"
-modified: 2026-02-04 12:00:00 +0100
+modified: 2026-10-12 22:38:05 +0200
 description: "Preserves the history of the original commits after git squash. Inspect the squash tree and cherry-pick whenever and whatever you want."
 tags: [git, squash-tree, version-control, collaboration]
 featured_post: false

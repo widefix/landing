@@ -6,6 +6,7 @@ tags: [ai, software-development, technical-ownership]
 featured_post: false
 image: ai-fluency-checkout.svg
 image_svg: ai-fluency-checkout.svg
+modified: 2026-11-21 23:26:55 +0100
 ---
 
 It hurts to hear that you’re moving too slowly when you’re doing the careful work your team has always counted on. And when AI can draft in minutes what used to take you hours, it’s easy to wonder where your experience fits.

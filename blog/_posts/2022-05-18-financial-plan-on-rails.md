@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Financial plan on Rails"
-modified: 2022-05-18 00:41:06 +0300
+modified: 2026-10-12 22:34:30 +0200
 description: "How to create a financial planning application on Rails."
 tags: [rails]
 comments: true

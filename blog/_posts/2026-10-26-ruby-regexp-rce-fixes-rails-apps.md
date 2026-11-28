@@ -1,6 +1,6 @@
 ---
 layout: post
-modified: 2026-11-07
+modified: 2026-11-13 13:59:13 +0100
 title: "Ruby Regexp RCE Fixes: What Rails App Owners Should Check"
 headline: "Ruby Regexp RCE Fixes: What Rails App Owners Should Check"
 description: "Ruby's October 2026 regexp fixes explained for Rails teams: assess untrusted patterns, update the runtime, and verify the deployed application."

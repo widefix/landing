@@ -14,6 +14,7 @@ image_svg: schema-rb-conflicts.svg
 social_image: schema-rb-conflicts-social.png
 social_image_width: 1200
 social_image_height: 630
+modified: 2026-10-19 16:47:56 +0200
 ---
 
 You changed one column. Your pull request changes five tables in `db/schema.rb`. A teammate asks why, and you have no good answer yet.

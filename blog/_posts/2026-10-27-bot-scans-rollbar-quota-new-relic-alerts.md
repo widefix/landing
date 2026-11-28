@@ -2,7 +2,7 @@
 layout: post
 title: "How bot scans used up my Rollbar quota and triggered New Relic alerts"
 headline: "How bot scans used up my Rollbar quota and triggered New Relic alerts"
-modified: 2026-10-27 12:00:00 +0100
+modified: 2026-10-29 00:46:02 +0100
 description: "Automated scans for exposed secrets filled my Rails error feed. Here is how I filtered routing errors in Rollbar, and why monitoring noise matters."
 tags: [rails, rails-development, monitoring, security]
 featured_post: false

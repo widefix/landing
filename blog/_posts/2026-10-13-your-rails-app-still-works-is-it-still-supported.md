@@ -16,6 +16,7 @@ social_image_height: 630
 related_posts:
   - /ruby-and-rails-upgrade-personal-experience/
   - /migrate-paperclip-to-activestorage-without-downtime/
+modified: 2026-10-14 00:16:22 +0200
 ---
 
 Customers can log in. Payments go through. The dashboard loads. From the outside, your Rails application looks healthy.

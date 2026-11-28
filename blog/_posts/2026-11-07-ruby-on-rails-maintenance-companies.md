@@ -2,7 +2,7 @@
 layout: post
 title: "Ruby on Rails maintenance companies: how to compare the right partner"
 headline: "Choose Rails maintenance around the application you already run"
-modified: 2026-11-07 12:00:00 +0100
+modified: 2026-11-13 13:59:13 +0100
 description: "Compare six Rails maintenance offers by onboarding, pricing, continuity and coverage, then use a production handover checklist to evaluate your shortlist."
 tags: [rails, maintenance, technical-ownership]
 featured_post: false

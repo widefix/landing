@@ -2,7 +2,7 @@
 layout: post
 title: "New UI Features for Schema Tracking and Migration Management in ActualDbSchema "
 headline: "New UI Features for Schema Tracking and Migration Management in ActualDbSchema "
-modified: 2025-02-28 14:28:19 +0400
+modified: 2026-10-12 22:38:05 +0200
 description: "Some description goes here."
 tags: [actual_db_schema, rails, rails-development, migrations]
 featured_post: false

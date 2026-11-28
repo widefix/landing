@@ -5,6 +5,7 @@ description: "In this post, I share a gem that lets you convert Ruby ranges to r
 tags: [ruby, gem]
 share: true
 comments: true
+modified: 2026-10-12 22:29:47 +0200
 ---
 Recently, I noticed that there is no Ruby library for converting Ruby ranges to regular expressions. That's why I decided to write it myself. This post simply shares the gem's link and a few examples of how to use it.
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Ruby Won't Die While We Still Love It"
 headline: "Ruby Won't Die While We Still Love It"
-modified: 2026-09-22 12:00:00 +0200
+modified: 2026-10-12 22:38:05 +0200
 description: "Why Ruby stays alive through the developers who love it: a personal story of building with Ruby, sharing gems, and earning the community's trust."
 tags: [ruby, rails, open-source, community]
 featured_post: false

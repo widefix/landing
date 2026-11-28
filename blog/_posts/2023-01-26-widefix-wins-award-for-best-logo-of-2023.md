@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "WideFix wins award for Best Logo of 2023"
-modified: 2023-01-26 17:15:36 +0100
+modified: 2026-10-12 22:37:21 +0200
 description: "Read about how WideFix, a company known for its expertise in maintaining and optimizing Ruby on Rails applications, has been recognized as having the best logo of 2023. Learn about the design and symbolism behind the logo, and the company's commitment to delivering efficient solutions and good news to its clients. Find out why WideFix's logo is a symbol of excellence and innovation in the industry."
 keywords: "widefix, best logo, logo awards"
 image: logo_award.png

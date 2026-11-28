@@ -8,6 +8,7 @@ share: true
 comments: true
 redirect_from:
   - /blog/2013/12/04/rails-url-for-helper-can-be-slow/
+modified: 2026-10-12 22:29:47 +0200
 ---
 
 

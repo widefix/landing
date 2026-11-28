@@ -12,6 +12,7 @@ image_svg: urgent-rails-issues-after-hours.svg
 author:
   name: Andrei Kaleshka
   linkedin: ka8725
+modified: 2026-11-22 19:56:59 +0100
 ---
 
 If I support your Ruby on Rails app and an urgent production issue comes up outside business hours, I can start investigating when I'm online and available. That might be in the evening or early in the morning. **It's flexible availability, not 24/7 on-call coverage.** If you need a guaranteed acknowledgement window, agree it before an incident.
