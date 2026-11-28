@@ -3,6 +3,7 @@ layout: post
 title: "Start with one server, even if you plan to take over the world"
 description: "A lesson from maintaining legacy Ruby on Rails apps: start with simple infrastructure and let real usage tell you when to scale."
 tags: [rails, infrastructure, startups, maintenance]
+modified: 2026-11-28 20:00:00 +0100
 featured_post: false
 toc: true
 image: start-with-one-server.svg
