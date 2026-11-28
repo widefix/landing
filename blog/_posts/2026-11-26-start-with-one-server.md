@@ -96,7 +96,7 @@ These production dashboards cover a longer period than the daily averages above.
   <figcaption>Apdex, a measure of response-time satisfaction, was 0.98 for the app server and 1.00 for the browser.</figcaption>
 </figure>
 
-This setup is much simpler than the alternative with a load balancer. It reduces complexity and operational overhead and simplifies maintenance and troubleshooting. Hence, it is **cost-effective**.
+This setup is much simpler than the alternative with a load balancer. It reduces complexity and operational overhead and simplifies maintenance and troubleshooting. Hence, it is **cost-effective**. The trade-off is that there is no redundancy, which I cover [below](#what-about-redundancy).
 
 The numbers suggest that increasing RAM should be our first infrastructure priority. With more users in the future, we can add more RAM to the server. But the app is safe for now. We may never need to add more servers or introduce a load balancer, which would be a more expensive solution. Keeping the infrastructure simple saves the client a decent amount of money each month. They can invest that money in higher-priority areas such as marketing, branding, and business and data analysis.
 
@@ -131,6 +131,26 @@ Monthly active users were about 22% higher on average in January–October 2026 
 
 For this product, the simple architecture is the key to sustainable growth.
 
+## What about redundancy?
+
+A fair objection is that one server is a single point of failure. If it dies, the app is down until someone replaces it. That is true, and "cheaper than two servers and a load balancer" is only half of the comparison. The other half is what downtime costs this particular business.
+
+Redundancy comes in levels, and each level costs more and adds more to maintain:
+
+- **Backups and a rehearsed restore.** Cheap, and the minimum for any production app. A backup you have never restored is only a hope.
+- **A second server behind a load balancer.** It protects you from a single machine failing. You pay for more infrastructure, and you now have to keep both servers identical, deploy to both, and watch the load balancer itself.
+- **A standby or failover at another provider.** It protects you from a provider-wide outage. It is a much bigger step than the previous one, because you also have to replicate data, keep the environments in sync, and decide how traffic switches over. Most of the cost is in testing that the failover really works.
+
+For the app in this article, I chose the first level plus the ability to rebuild quickly. Over the last five years, this single Linode server has been more reliable for us than the apps we have run on AWS and Heroku. That is one example, not a guarantee. A single server will fail someday, and an hour of downtime is a realistic outcome. For this product, users can tolerate that. For a payment-critical or life-critical system, they might not, and the answer would be different.
+
+The same trade-off showed up when Heroku had a multi-day outage last year. Leadership discussed a parallel environment at another provider and decided the cost and complexity were not worth it. Redundancy is a business decision, not a technical default. So ask:
+
+- How much does an hour of downtime cost, in revenue and in trust?
+- How long would it take us to restore from backups on a new server?
+- Has anyone actually tried it?
+
+If the answers show that downtime is too expensive, add redundancy at that point, one level at a time. Starting simple does not mean ignoring failure. It means paying for protection in proportion to the risk.
+
 ## What about AI vibe-coded projects?
 
 I once inherited a commercial vibe-coded project. Unfortunately, it never gained traction due to market fit issues and low sales. Choosing the right product and timing is crucial. Even without real users, I noticed several technical problems in the code:
@@ -147,7 +167,7 @@ It doesn't matter who or what complicates things from the start, though. The ove
 
 ## Conclusion
 
-Keeping tech simple is an important part of unlocking a business's growth potential. Start with simple flat tech. **Ruby on Rails** is a perfect fit for building an MVP. It has been that way since its early rise, and it is still relevant in 2026, in the AI era. I'm pretty sure it will be in 2027, too. And yes, start with one server and adjust when necessary. Even if you are going to take over the world.
+Keeping tech simple is an important part of unlocking a business's growth potential. Start with simple flat tech. **Ruby on Rails** is a perfect fit for building an MVP. It has been that way since its early rise, and it is still relevant in 2026, in the AI era. I'm pretty sure it will be in 2027, too. And yes, start with one server, know what downtime would cost you, and adjust when necessary. Even if you are going to take over the world.
 
 While AI accelerates software development, it won't replace people. IT products serve human needs. So human insight remains essential to building useful products.
 
