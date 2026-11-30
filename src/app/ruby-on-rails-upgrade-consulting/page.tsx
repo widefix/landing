@@ -3,7 +3,7 @@ import FocusedServicePage, { serviceMetadata, type FocusedService } from '@/comp
 const service: FocusedService = {
   slug: 'ruby-on-rails-upgrade-consulting',
   title: 'Ruby on Rails Upgrade Consulting | WideFix',
-  description: 'Plan and implement Ruby and Rails upgrades for an existing application. Resolve compatibility blockers, test critical workflows and release changes in agreed stages.',
+  description: 'Expert Ruby on Rails upgrade services tailored for your existing SaaS or product application. We specialize in planning and executing seamless Ruby and Rails version upgrades, resolving compatibility blockers, ensuring critical workflow testing, and delivering staged releases that minimize downtime and risk. Partner with WideFix to modernize your app efficiently while aligning upgrades with your business priorities and budget.',
   heading: 'Rails upgrade consulting for the product your customers already use',
   intro: 'Tell us what is making your upgrade urgent or holding it back. We investigate your existing Rails application, agree priorities and a practical target with you, then handle compatibility fixes, testing and release within the agreed scope and budget. Your team gets a clear next step without having to turn every blocker into a technical ticket.',
   image: '/img/showcases/palladium-rails-upgrade.svg',
