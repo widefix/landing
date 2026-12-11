@@ -3,7 +3,7 @@ layout: post
 title: "Safe enums in Ruby"
 description: "An implementation of safe enums in Ruby. Why, and what for? Read this post about the
               mezuka/enum gem."
-modified: 2026-10-12 22:29:47 +0200
+modified: 2026-12-11 11:57:11 +0100
 tags: [ruby, gem]
 comments: true
 share: true
@@ -14,7 +14,7 @@ surprising that Ruby doesn't have an enum implementation out of the box. Someone
 there is a `Symbol` type in Ruby, and using it instead would be enough. Well, that may be true for
 a very small project, but if you have a big one, things get much harder.
 
-**TL;DR:** use [this gem](https://github.com/mezuka/enum).
+**TL;DR:** use [this gem](https://rubygems.org/gems/safe-enum).
 
 ## What the heck?
 
@@ -49,7 +49,7 @@ Notably, neither existing Symbols nor other standard Ruby types cover the entire
 
 ## The solution
 
-In our project ([Mezuka](https://mezuka.com)), we have many entities that should behave like enums. We used one of the existing gems (to be honest, I had used many Ruby enum implementations in my projects before). But it didn't fit us and had unnecessary functionality. During yet another refactoring, we introduced our own library that solves these issues and completely fits us. Finally, we released this [gem](https://github.com/mezuka/enum), called [safe-enum](https://rubygems.org/gems/safe-enum).
+In our project ([Mezuka](https://mezuka.com)), we have many entities that should behave like enums. We used one of the existing gems (to be honest, I had used many Ruby enum implementations in my projects before). But it didn't fit us and had unnecessary functionality. During yet another refactoring, we introduced our own library that solves these issues and completely fits us. Finally, we released this [gem](https://rubygems.org/gems/safe-enum), called safe-enum.
 
 So what issues does it solve?
 
@@ -159,4 +159,4 @@ There are many other gems that try to implement Ruby enums, but as I already sai
 
 ## Conclusion
 
-In our gem, we tried to follow the enum definition rules while having a solution that's easy to use and maintain. I think we managed this. If you have feedback, please comment or post issues on [github](https://github.com/mezuka/enum/issues). Your pull requests are always welcome.
+In our gem, we tried to follow the enum definition rules while having a solution that's easy to use and maintain. I think we managed this. If you have feedback, please share it on the [safe-enum RubyGems page](https://rubygems.org/gems/safe-enum).
