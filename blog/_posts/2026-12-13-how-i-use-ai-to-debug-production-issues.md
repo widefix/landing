@@ -7,6 +7,7 @@ featured_post: false
 image: how-i-use-ai-to-debug-production-issues.svg
 image_svg: how-i-use-ai-to-debug-production-issues.svg
 modified: 2026-12-13 14:47:00 +0100
+toc: true
 ---
 
 I've been a member of the Toptal freelance network since 2013. Being part of that network gives me a lot, and I truly appreciate it. That community lets me see where the whole IT industry stands. A lot of internal news becomes public sooner or later. But in the private community, I'm on the cutting edge. That's valuable. Let's see exactly how.
