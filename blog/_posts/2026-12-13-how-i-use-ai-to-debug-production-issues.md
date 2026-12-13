@@ -166,6 +166,8 @@ This is part of what taking technical ownership of an existing Ruby on Rails app
 
 This section might be of interest only to those who want to know more about "How?" rather than "What?" and "Why?"
 
+1. GitHub Copilot CLI
+
 To run Copilot CLI, I use this command:
 
 ```sh
@@ -175,6 +177,8 @@ copilot --allow-all --model fusion
 `--allow-all` means it doesn't ask me to approve commands, which can number in the tens or even hundreds per session. Yes, I understand that it's not safe. But I take that risk to stay productive.
 
 `--model fusion` is a recent Copilot mode that chooses which model to use based on the prompt. It also saves tokens. My first impression? It's not perfect, but it works well enough. Sometimes, it makes surprising choices, like using MAI Code or older GPT models that fit the tasks. In the session above, I saw it choose MAI Code for analysis and the preliminary fix, then GPT-6 Luna to make a PR. Who knows why, but it worked. I'm also satisfied with the quality of the code that MAI Code initially produced.
+
+2. Keychain for managing secrets
 
 To add an API key, secret, or password locally and securely:
 
@@ -194,6 +198,21 @@ To view it:
 security find-generic-password -s "token/secret name" -w
 ```
 
-I also keep a set of global skills in `~/.copilot/skills`. I ask AI to generate them for me. So far, I haven't needed to change anything.
+I prefer to prefix token and secret names with the project name and use that project name in the skill description for the context. This helps preventing mixing up skills across projects.
 
-And yes, I prefer to prefix token and secret names with the project name and use that project name as context in the skill. This helps prevent teams from mixing up skills across projects.
+
+3. Harness
+
+I also keep a set of global skills in `~/.copilot/skills`. I ask AI to generate them for me. I do that whenever I see how to help AI improve my workflow and become more efficient and knowledgeable. So far, I haven't needed to change anything after adding a skill. So I continue to rely on AI to maintain and expand this set of skills as needed.
+
+4. Local development environment setup
+
+I use iTerm2 as my terminal emulator for local development. It provides a lot of customization options and integrates well with my workflow, including managing multiple sessions, split panes, and keyboard shortcuts.
+
+I use `z` ([zoxide](https://github.com/ajeetdsouza/zoxide)), which allows me to jump to frequently used directories with minimal typing. This significantly speeds up navigation within my projects, especially when working with multiple repositories or deep directory structures.
+
+5. Blogging
+
+For blogging, I also use AI to help me with grammar ([Hamingway](https://hemingwayapp.com/)) and text simplification. Locally, Copilot generates these neaty images you see next to each post and helps me with taking the text content I prepare in Hamingway and turning it into a polished blog post.
+
+You can observe the results of this process in [this pull request](https://github.com/widefix/landing/pull/83). This is a pull request for this blog post you are currently reading. Funny situation, hah? - The article describes how I use AI to debug production issues, and the pull request shows how AI helps me polish, format, and publish the blog post itself.
