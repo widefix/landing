@@ -6,6 +6,7 @@ tags: [ai, ruby-on-rails, debugging, technical-ownership]
 featured_post: false
 image: how-i-use-ai-to-debug-production-issues.svg
 image_svg: how-i-use-ai-to-debug-production-issues.svg
+modified: 2026-12-13 14:47:00 +0100
 ---
 
 I've been a member of the Toptal freelance network since 2013. Being part of that network gives me a lot, and I truly appreciate it. Being part of that community lets me see where the whole IT industry stands. A lot of internal news becomes public sooner or later. But in the private community, I'm on the cutting edge. That's valuable.
@@ -97,6 +98,10 @@ Then I went to my terminal (I use iTerm), opened the app folder, and switched to
 Fix <Rollbar item URL>
 ```
 
+Here's what that session looked like. Copilot Fusion picked MAI Code 2 Flash for the initial fix and found the project's Ruby and RSpec instructions. When I asked it to open a pull request, it switched to GPT-6 Luna. The session showed 3.23 AI credits used. I also found the Pull requests tab handy for seeing what was already open for the project.
+
+![Annotated screenshot of my Copilot session showing the Rollbar prompt, project instructions, model switch, and 3.23 AI credits used.]({{ site.url }}/images/production-debugging-copilot-session.jpg)
+
 After a few minutes, I got the result: there was a fix and an open pull request. I went to GitHub and spent about one to two minutes looking over the changes to see if they made sense. They looked OK to me. But I asked Copilot to review them to make sure I hadn't missed anything. AI sometimes helps me see the problem from another angle. I didn't want to miss that opportunity.
 
 After three minutes, I received feedback that made sense to me.
@@ -169,7 +174,7 @@ copilot --allow-all --model fusion
 
 `--allow-all` means it doesn't ask me to approve commands, which can number in the tens or even hundreds per session. Yes, I understand that it's not safe. But I take that risk to stay productive.
 
-`--model fusion` is a recent Copilot mode that chooses which model to use based on the prompt. It also saves tokens. My first impression? It's not perfect, but it works well enough. Sometimes, it makes surprising choices, like using MAI Code or older GPT models that fit the tasks. In the session above, I saw it choose MAI Code for analysis and the preliminary fix, then GPT 6.1 to make a PR. Who knows why, but it worked. I'm also satisfied with the quality of the code that MAI Code initially produced.
+`--model fusion` is a recent Copilot mode that chooses which model to use based on the prompt. It also saves tokens. My first impression? It's not perfect, but it works well enough. Sometimes, it makes surprising choices, like using MAI Code or older GPT models that fit the tasks. In the session above, I saw it choose MAI Code for analysis and the preliminary fix, then GPT-6 Luna to make a PR. Who knows why, but it worked. I'm also satisfied with the quality of the code that MAI Code initially produced.
 
 To add an API key, secret, or password locally and securely:
 
