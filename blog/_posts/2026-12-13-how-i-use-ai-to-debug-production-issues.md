@@ -9,7 +9,7 @@ image_svg: how-i-use-ai-to-debug-production-issues.svg
 modified: 2026-12-13 14:47:00 +0100
 ---
 
-I've been a member of the Toptal freelance network since 2013. Being part of that network gives me a lot, and I truly appreciate it. Being part of that community lets me see where the whole IT industry stands. A lot of internal news becomes public sooner or later. But in the private community, I'm on the cutting edge. That's valuable. By this article I wanted to reveal how is that as it lead me to see better things around me from the different perspective.
+I've been a member of the Toptal freelance network since 2013. Being part of that network gives me a lot, and I truly appreciate it. Being part of that community lets me see where the whole IT industry stands. A lot of internal news becomes public sooner or later. But in the private community, I'm on the cutting edge. That's valuable. Let's see how exactly.
 
 ## Toptal introduces an AI assessment
 
