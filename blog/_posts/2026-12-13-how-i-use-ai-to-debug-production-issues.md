@@ -9,7 +9,7 @@ image_svg: how-i-use-ai-to-debug-production-issues.svg
 modified: 2026-12-13 14:47:00 +0100
 ---
 
-I've been a member of the Toptal freelance network since 2013. Being part of that network gives me a lot, and I truly appreciate it. Being part of that community lets me see where the whole IT industry stands. A lot of internal news becomes public sooner or later. But in the private community, I'm on the cutting edge. That's valuable.
+I've been a member of the Toptal freelance network since 2013. Being part of that network gives me a lot, and I truly appreciate it. Being part of that community lets me see where the whole IT industry stands. A lot of internal news becomes public sooner or later. But in the private community, I'm on the cutting edge. That's valuable. By this article I wanted to reveal how is that as it lead me to see better things around me from the different perspective.
 
 ## Toptal introduces an AI assessment
 
@@ -216,3 +216,17 @@ I use `z` ([zoxide](https://github.com/ajeetdsouza/zoxide)), which allows me to 
 For blogging, I also use AI ([Hemingway](https://hemingwayapp.com/)) to help me with grammar and text simplification. Locally, Copilot generates these neat images you see next to each post. It helps me with taking the text content I prepare in Hemingway and turning it into a polished blog post.
 
 You can observe the results of this process in [this pull request](https://github.com/widefix/landing/pull/83). This is a pull request for this blog post you are currently reading. Funny situation, hah? - The article describes how I use AI to debug production issues, and the pull request shows how AI helps me polish, format, and publish the blog post itself.
+
+## Conclusion
+
+When I began this blog post, I wanted to share an example of how I use AI. The Toptal AI assessment changed how I think. It helped me spot simple ways to improve other people’s workflows. This led to a discussion about how I use AI in my work. I use it to debug issues, manage secrets, set up my local development environment, and write blog posts.
+
+Today, AI agents are everywhere. They support software development, content creation, personal productivity, and decision-making. Using these tools can boost efficiency and spark innovation. As AI develops, professionals in many fields may find it useful to add AI to their workflows.
+
+From my experience, effectively using AI means understanding its strengths and limits. It also involves creating workflows that blend human skills with AI capabilities. This approach helps us unlock AI's potential while keeping control and ensuring quality.
+
+A key question is what role humans should play in an AI-driven world. While AI enhances our abilities, human judgment, creativity, and ethics are irreplaceable. The challenge is to use AI’s strengths while keeping human oversight. This helps ensure responsible outcomes.
+
+I choose to see AI as a powerful tool that complements my skills rather than replaces them. I use AI for repetitive tasks, insights and productivity. I keep critical decisions and creative work in my hands. This balance lets me enjoy AI's benefits. I can still uphold my standards and values.
+
+To put it simply, we build IT products and content for people. Only people can understand other people. Hence, be more human to better understand what you do.
