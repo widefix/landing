@@ -198,7 +198,7 @@ To view it:
 security find-generic-password -s "token/secret name" -w
 ```
 
-I prefer to prefix token and secret names with the project name and use that project name in the skill description for the context. This helps preventing mixing up skills across projects.
+I prefer to prefix token and secret names with the project name and use that project name in the skill description for the context. This helps prevent mixing up skills across projects.
 
 
 3. Harness
@@ -213,6 +213,6 @@ I use `z` ([zoxide](https://github.com/ajeetdsouza/zoxide)), which allows me to 
 
 5. Blogging
 
-For blogging, I also use AI to help me with grammar ([Hamingway](https://hemingwayapp.com/)) and text simplification. Locally, Copilot generates these neaty images you see next to each post and helps me with taking the text content I prepare in Hamingway and turning it into a polished blog post.
+For blogging, I also use AI to help me with grammar ([Hemingway](https://hemingwayapp.com/)) and text simplification. Locally, Copilot generates these neat images you see next to each post and helps me with taking the text content I prepare in Hemingway and turning it into a polished blog post.
 
 You can observe the results of this process in [this pull request](https://github.com/widefix/landing/pull/83). This is a pull request for this blog post you are currently reading. Funny situation, hah? - The article describes how I use AI to debug production issues, and the pull request shows how AI helps me polish, format, and publish the blog post itself.
