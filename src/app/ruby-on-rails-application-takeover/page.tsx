@@ -31,7 +31,7 @@ export default function RailsTakeoverPage() {
           <div>
             <p className="rails-eyebrow">A dependable handover for a live product</p>
             <h1>Need someone to take over your existing <span>Rails application?</span></h1>
-            <p className="rails-intro">Whether your developer has left, your agency is moving on or your team needs Rails expertise, WideFix can take technical ownership of your application. We learn the system, keep it running and continue developing the product.</p>
+            <p className="rails-intro">If your Rails developer has left and you need a reliable team to maintain and evolve your app, WideFix specializes in seamless Ruby on Rails application takeovers. We quickly learn your codebase, stabilize production, handle urgent fixes, and plan ongoing maintenance and feature development tailored to your business goals. Our takeover service ensures minimal disruption and a clear path forward with transparent budgets and expert support.</p>
             <div className="rails-actions"><RailsCall /><Link href={maintenanceBudgetHref}>See the {development.monthlyBudget}/month maintenance option <LinkIndicator /></Link><Link href="#handover">What happens during a handover? <LinkIndicator /></Link></div>
           </div>
           <div className="rails-hero-aside">
