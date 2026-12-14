@@ -83,7 +83,7 @@ export default function ReactNativeAudioMixerPage() {
             </div>
             <figure>
               <video controls playsInline preload="none" poster="/img/react-native-audio-mixer/mixer-explainer-poster.jpg" aria-label="Illustrated walkthrough of synchronized tracks and mixer controls">
-                <source src="/img/react-native-audio-mixer/mixer-explainer-master-emissary.mp4" type="video/mp4" />
+                <source src="/img/react-native-audio-mixer/mixer-explainer-master-emissary.mp4?v=1" type="video/mp4" />
                 Your browser does not support HTML video.
               </video>
               <figcaption className="schema-workflow-note">
