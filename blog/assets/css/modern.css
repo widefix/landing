@@ -590,6 +590,18 @@ body.blog-modern .article-byline img {
   margin: 28px auto;
   border-radius: 8px;
 }
+.article-content .article-figure {
+  margin: 28px 0;
+}
+.article-figure img {
+  margin: 0 auto;
+}
+.article-figure figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
 .article-content blockquote {
   border-left: 3px solid #6b91b0;
   padding: 8px 24px;

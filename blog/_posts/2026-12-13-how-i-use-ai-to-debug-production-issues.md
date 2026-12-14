@@ -6,7 +6,7 @@ tags: [ai, ruby-on-rails, debugging, technical-ownership]
 featured_post: false
 image: how-i-use-ai-to-debug-production-issues.svg
 image_svg: how-i-use-ai-to-debug-production-issues.svg
-modified: 2026-12-13 14:47:00 +0100
+modified: 2026-12-14 18:20:31 +0100
 toc: true
 ---
 
@@ -98,23 +98,27 @@ I receive Rollbar notifications by email. That's where I get the Rollbar item UR
 Fix <Rollbar item URL>
 ```
 
-Below is what that session looked like. Copilot Fusion chose MAI Code 2 Flash for the initial fix. It also found the project’s Ruby and RSpec instructions. It investigated the issue. Then it prepared a fix based on what it found and the project harness. When I asked it to open a pull request, it switched to GPT-6 Luna. The session showed 3.23 AI credits used. It became an inexpensive operation.
-
-![Annotated screenshot of my Copilot session showing the Rollbar prompt, project instructions, model switch, and 3.23 AI credits used.]({{ site.url }}/images/production-debugging-copilot-session.jpg)
+<figure class="article-figure">
+  <img src="{{ site.url }}/images/production-debugging-copilot-session.jpg" alt="Annotated screenshot of my Copilot session showing the Rollbar prompt, project instructions, model switch, and 3.23 AI credits used." width="3024" height="1896" loading="lazy">
+  <figcaption>Copilot Fusion chose MAI Code 2 Flash for the initial fix. It also found the project’s Ruby and RSpec instructions. It investigated the issue. Then it prepared a fix based on what it found and the project harness. When I asked it to open a pull request, it switched to GPT-6 Luna. The session showed 3.23 AI credits used. It became an inexpensive operation.</figcaption>
+</figure>
 
 After a few minutes from the prompt, I got the result: there was a fix and an open pull request. I went to GitHub and spent about one to two minutes looking over the changes to see if they made sense. They looked OK to me. But I asked Copilot to review them to make sure I hadn't missed anything. AI sometimes helps me see the problem from another angle. I didn't want to miss that opportunity.
 
-After three minutes, I received feedback that made sense to me.
+After 3 minutes, I received feedback that made sense to me.
 
-![Copilot points out that a duplicate user ID could hide an unrelated API error and suggests checking that all errors are duplicates.]({{ site.url }}/images/production-debugging-copilot-review.png)
+<figure class="article-figure">
+  <img src="{{ site.url }}/images/production-debugging-copilot-review.png" alt="Copilot points out that a duplicate user ID could hide an unrelated API error and suggests checking that all errors are duplicates." width="3024" height="1896" loading="lazy">
+  <figcaption>Review from Copilot: it points out that a duplicate user ID could hide an unrelated API error and suggests checking that all errors are duplicates.</figcaption>
+</figure>
 
 The changes made sense to me. They might be too defensive, and that scenario will probably never arise. Still, in this situation, better safe than sorry.
 
-I committed the changes right from GitHub and requested another review from the bot. Another three minutes passed. This time, the bot flagged that the test could pass without making a Drip request.
+I committed the changes right from GitHub and requested another review from the bot. Another 3 minutes passed and I receive another round of feedback. This time, the bot flagged that the test could pass without making a Drip request.
 
 ![Copilot flags that the duplicate-response test can pass without making a Drip request.]({{ site.url }}/images/production-debugging-copilot-test-review.png)
 
-Rhetorical question: why not suggest it in the first run? Anyway, I committed the suggestions from the GitHub UI right away. Then I asked the bot to review again. Another three minutes passed, and I finally got approval from the bot. By then, CI was already green (yes, we have such fast unit tests).
+This fix popped up after the previous suggestions were applied. Rhetorical question: why not suggest it in the first run? Anyway, I committed the suggestions from the GitHub UI right away. Then I asked the bot to review again. Another 3 minutes passed, and I finally got approval from the bot. By then, CI was already green (yes, we have such fast unit tests).
 
 In the end, here's how I counted the time:
 
