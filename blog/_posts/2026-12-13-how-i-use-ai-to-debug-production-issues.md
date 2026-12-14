@@ -71,10 +71,6 @@ This is what I did:
 
 You don't need to install a CLI or configure MCP for each monitoring system. AI can write one-off API requests each time. However, a dedicated CLI or MCP makes more economic sense. It generates less code and saves tokens. It also makes scripts used to communicate with these third-party systems more reliable.
 
-I use GitHub Copilot CLI. So I will show how I use this tool. But the same idea works with other AI tools, including Codex, Claude, and chat tools in text editors.
-
-AI excels at gathering data from many sources. Give it access to data sources relevant to a production debugging problem. Then it can analyze the available information when prompted.
-
 ## What I achieve by that setup
 
 Now, a simple prompt like this can replace hours of routine work:
@@ -108,7 +104,7 @@ After a few minutes from the prompt, I got the result: there was a fix and an op
 After 3 minutes, I received feedback that made sense to me.
 
 <figure class="article-figure">
-  <img src="{{ site.url }}/images/production-debugging-copilot-review.png" alt="Copilot points out that a duplicate user ID could hide an unrelated API error and suggests checking that all errors are duplicates." width="3024" height="1896" loading="lazy">
+  <img src="{{ site.url }}/images/production-debugging-copilot-review.png" alt="Copilot points out that a duplicate user ID could hide an unrelated API error and suggests checking that all errors are duplicates." width="1990" height="1356" loading="lazy">
   <figcaption>Review from Copilot: it points out that a duplicate user ID could hide an unrelated API error and suggests checking that all errors are duplicates.</figcaption>
 </figure>
 
