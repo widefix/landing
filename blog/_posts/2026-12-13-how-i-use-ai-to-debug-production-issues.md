@@ -118,11 +118,11 @@ I committed the changes right from GitHub and requested another review from the 
 </figure>
 
 
-This fix popped up after the previous suggestions were applied. Rhetorical question: why not suggest it in the first run? Anyway, I committed the suggestions from the GitHub UI right away. Then I asked the bot to review again. Another 3 minutes passed, and I finally got approval from the bot. By then, CI was already green (yes, we have such fast unit tests).
+This fix popped up after the previous suggestions applied. Rhetorical question: why not suggest it in the first run? Anyway, I committed the suggestions from the GitHub UI right away. Then I asked the bot to review again. Another 3 minutes passed, and I finally got approval from the bot. By then, CI was already green (yes, we have such fast unit tests).
 
 <figure class="article-figure">
-  <img src="{{ site.url }}/images/production-debugging-copilot-test-review.png" alt="Copilot flags that the duplicate-response test can pass without making a Drip request." width="2064" height="742" loading="lazy">
-  <figcaption>Received approval from Copilot after the final review.</figcaption>
+  <img src="{{ site.url }}/images/production-debugging-copilot-received-approval-from-copilot.png" alt="Received approval from Copilot after the final review." width="2064" height="742" loading="lazy">
+  <figcaption style="text-align: center;">Received approval from Copilot after the final review.</figcaption>
 </figure>
 
 In the end, here's how I counted the time:
