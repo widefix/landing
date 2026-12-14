@@ -18,8 +18,6 @@ Recently, Toptal asked me to take their internal AI assessment. Because they rar
 
 I answered all the questions in the assessment, and I must admit it was not easy at all. There were 20 questions, and I could spend only one minute answering each one. Any time I saved wouldn't carry over to the next question. So it was a bit stressful. To summarize, the questions were about using AI tools securely and efficiently. They were all meaningful and profound to me. That's why I love Toptal so much: depth at every level of the company. It was like that when I was part of Toptal's core team, and it seems that's still true. Some questions were unclear, and one or two puzzled me. So right now, I'm not sure whether I've passed this part of the assessment. I'm still waiting for feedback.
 
-## AI experience
-
 As part of the assessment, there were two ways to show that I use AI in practice. One was to provide certificates. The other was to provide practical examples.
 
 Shame on me, but as of December 11, 2026, I don't have a certificate that directly relates to AI. I've learned about AI through practical use in my daily work and life, or by watching how people around me use it. I also read social media feeds that have recently been full of AI-related content. I take them with some mistrust, though, and choose only what matters to me and my job. Lifelong learning is my main course and my certificate.
@@ -30,80 +28,81 @@ Shame on me, but as of December 11, 2026, I don't have a certificate that direct
 
 Not long before that, on a call with a potential client, I was asked a very similar question: "How do you use AI in your daily job?" Clearly, I was unprepared and hadn't done my homework. The hard part was explaining the decisions I make almost automatically. They seemed too obvious to mention. But they were exactly what the client wanted to understand.
 
-Many questions that are important to a client are already part of how I think and work. So I keep them to myself and often forget to say them aloud. Sharing all that "insignificant" information is a significant challenge for me. Curse of knowledge.
+Many questions that are important to a client are already part of how I think and work. So I keep them to myself and often forget to say them aloud. Sharing all that "insignificant" information is a significant challenge for me. Curse of knowledge. I aim to spell out some of those automatic decisions in this post. This will make them clear to others.
 
-## A practical example
+## AI is there to speed up routine tasks
 
-In this post, I want to share a practical example from my daily work. I follow this mantra:
+In this post, I want to share a practical example from my daily work. While there are many ways to use AI, I follow this mantra:
 
-* AI is there to speed up routine tasks.
-* I'm responsible for its decisions, the results, and the impact of those solutions on the business.
+1. AI is there to speed up routine tasks.
+2. I'm responsible for its decisions, the results, and the impact of those solutions on the business.
 
 I mainly maintain applications that run in production and serve real customers. Making mistakes in this environment is not acceptable. Introducing a new workflow to promote AI trends, such as software factories, can be risky. Plus, these solutions can sometimes cost more than labor. That raises another question: what happens next when you fully switch to a software factory and fire everyone around you? I'll leave that question to business owners. As for me, I have an answer: don't let your business fall into a trap.
 
-Given this context, production debugging is a strong example. AI adds value to an existing workflow while leaving little room for further automation. That's why this might last for some time.
+I believe that production debugging would be a strong example. It allows me to show how AI can work in existing businesses. In my example, AI improves the current workflow. But I admit, that it also enables some further automation. Thus, this suggests the approach may remain effective for some time.
 
-## Contemporary infrastructure
+Production applications often use application performance monitoring (APM), logging, and error-tracking systems. These tools help run apps smoothly. They are key sources of truth for understanding issues during application runtime. Developers use them to analyze defects or outages and plan fixes properly.
 
-Production applications often include application performance monitoring (APM), logging, and error tracking tools. These tools monitor performance and track errors. Developers use them to investigate issues in production. These often involve performance problems or workflow defects.
+The challenge is that doing this manually takes a lot of time. When a bug showed up, I often had to check several systems. Some of them hold the necessary information for debugging in a raw format. I would need to see what was happening and how the bug affected everything.
 
-The challenge is that doing this manually takes a lot of time. Before AI, when a bug showed up, I often had to check several systems. I needed to see what was happening and how the bug affected everything.
+Here's how a typical bug fix looked. First, I would urgently open the error stack trace in the tracking tool. Then, I'd go to the source code and locate the relevant files using the stack trace. Next, I'd read the code to understand the impact. If that didn't clarify things, I would check the logs. These are usually raw and would take some ingenuity to interpret. I'd also look at the database to see if there is any affected data. If the issue involved performance problems, I'd examine the APM. Then I'd plan what to do, rank the tasks, and finally put the fixes in place.
 
-Here's how a typical bug fix looked. First, I would urgently open the error stack trace in the tracking tool. Then, I'd go to the source code and locate the relevant files using the stack trace. Next, I'd read the code to understand the impact. If that didn't clarify things, I would check the logs. I'd also look at the database to see what data was affected. If the issue involved performance problems, I'd examine the APM. Then I'd plan what to do, prioritize the tasks, and finally implement them.
+This work is true craftsmanship. A project manager I worked with once said it's like detective work. And I agree. But it also gives me a deep sense of satisfaction.
 
-This work is true craftsmanship. A project manager I worked with once said it's like detective work. And I agree. It gives me a deep sense of satisfaction.
-
-While looking for a fix, there were routine steps that, deep down, I felt would be great to automate. But I also knew that automating them correctly would take time. And the results weren't guaranteed. It felt like a classic NP problem. That's why I didn't even try to make it better for myself.
+In the debugging process above, there were routine steps which I felt would be great to automate. But I also knew that automating them would not be cheap. Moreover, it would not guarantee any success. It was like a classic NP problem. That's why I didn't even try.
 
 However, when AI showed up, it was clear what to do.
 
 ## My AI setup for debugging production issues
 
-Recently, I've noticed that I spend less and less time in a code editor. Instead, I spend almost all my time working from the CLI. I use GitHub Copilot CLI, but the same idea works with other AI tools, including Codex, Claude, and chat tools in text editors. It doesn't matter which one you use for this workflow; the idea is the same.
+I use GitHub Copilot CLI. So I will show how I use this tool. But the same idea works with other AI tools, including Codex, Claude, and chat tools in text editors.
 
-AI excels at gathering data from many sources. The solution is clear: give AI access to the data sources relevant to your problem, then start prompting.
+AI excels at gathering data from many sources. Give it access to data sources relevant to a production debugging problem. Then it can analyze the available information when prompted.
 
-So this is what I did:
-
-* Issued access tokens for APM, logging, and error tracking systems.
-* Saved these tokens securely on my machine. I used the macOS Keychain by running the `security` command in a terminal.
+This is what I did:
+* Issued access tokens for APM, logging, and error-tracking systems.
+* Saved the secrets securely on my machine. I used the macOS Keychain by running the `security` command in a terminal.
+* Instructed Copilot that it can use these tools' APIs with those secrets.
+* For tools that support MCP, I connected them via MCP instead of their APIs.
 * Gave AI access to a read-only database replica.
 * Gave it access to the code locally.
-* Configured the GitHub CLI (`gh`) so Copilot CLI can manage pull requests directly.
+* Configured the GitHub CLI.
 * Added global skills so that AI knows how to use these tools.
 
-You don't need to install a CLI for each monitoring system. AI can write one-off API requests for all of them. However, a dedicated CLI makes more economic sense to me. It generates less code and saves tokens. I already had the GitHub CLI installed, so I kept it.
+You don't need to install a CLI or configure MCP for each monitoring system. AI can write one-off API requests each time. However, a dedicated CLI or MCP makes more economic sense. It generates less code and saves tokens. It also makes scripts used to communicate with these third-party systems more reliable.
 
-## Results
+I use GitHub Copilot CLI. So I will show how I use this tool. But the same idea works with other AI tools, including Codex, Claude, and chat tools in text editors.
+
+AI excels at gathering data from many sources. Give it access to data sources relevant to a production debugging problem. Then it can analyze the available information when prompted.
+
+## What I achieve by that setup
 
 Now, a simple prompt like this can replace hours of routine work:
 
-* `Why do we have this exception <error tracking URL>?`
-* `Fix the exception <error tracking URL>.`
+* `Why do we have this <error tracking URL>?`
+* `Fix <error tracking URL>.`
 
-It can check these data sources and debug issues. As a result, I get either an evidence-backed explanation of what's happening or a quick fix, such as a pull request on GitHub.
+As a result, I get either an evidence-backed explanation of what's happening or a quick fix, such as a pull request on GitHub.
 
-A fair question is: does this work? It depends. Sometimes, AI creates a detailed plan for fixing the issue. Other times, the solution is more complex than it needs to be. Because of this, I still review the code and the suggestions that AI generates.
+A fair question, though: does this work? It depends. Sometimes, AI creates too detailed a plan for fixing the issue with unnecessary steps. Other times, the solution is more complex than it needs to be. Because of this, I still review the code and the suggestions that AI generates.
 
-I don't track how many fixes work out of the box and pass review right away. I also don't track how many need changes afterward. It wouldn't change anything for me. I'm satisfied with the result, and I don't need to do the routine part of the detective work.
+I don’t track how many fixes work out of the box and pass review right away. I also don’t track how many need changes afterward. That’s because it wouldn’t change anything for me. Review involved many complexities and challenges. Still, I’m satisfied with the result as I don’t need to do the routine part of detective work anymore.
 
 ## A real example
 
-For this demo, I took one exception we recently received in production. After a quick look at Rollbar, I already knew it wasn't important and wasn't a blocker.
+To show this setup in action, I chose one exception we recently received in production.
 
-I receive Rollbar notifications by email. That's where I got the Rollbar item URL.
-
-Then I went to my terminal (I use iTerm), opened the app folder, and switched to the `master` branch to work from up-to-date code. Then I ran Copilot CLI and entered this prompt:
+I receive Rollbar notifications by email. That's where I get the Rollbar item URL. Then I open my terminal (iTerm) and go to the app folder. I switch to the `master` branch to investigate using up-to-date code. Then I run Copilot CLI and prompt this:
 
 ```text
 Fix <Rollbar item URL>
 ```
 
-Here's what that session looked like. Copilot Fusion picked MAI Code 2 Flash for the initial fix and found the project's Ruby and RSpec instructions. When I asked it to open a pull request, it switched to GPT-6 Luna. The session showed 3.23 AI credits used. I also found the Pull requests tab handy for seeing what was already open for the project.
+Below is what that session looked like. Copilot Fusion chose MAI Code 2 Flash for the initial fix. It also found the project’s Ruby and RSpec instructions. It investigated the issue. Then it prepared a fix based on what it found and the project harness. When I asked it to open a pull request, it switched to GPT-6 Luna. The session showed 3.23 AI credits used. It became an inexpensive operation.
 
 ![Annotated screenshot of my Copilot session showing the Rollbar prompt, project instructions, model switch, and 3.23 AI credits used.]({{ site.url }}/images/production-debugging-copilot-session.jpg)
 
-After a few minutes, I got the result: there was a fix and an open pull request. I went to GitHub and spent about one to two minutes looking over the changes to see if they made sense. They looked OK to me. But I asked Copilot to review them to make sure I hadn't missed anything. AI sometimes helps me see the problem from another angle. I didn't want to miss that opportunity.
+After a few minutes from the prompt, I got the result: there was a fix and an open pull request. I went to GitHub and spent about one to two minutes looking over the changes to see if they made sense. They looked OK to me. But I asked Copilot to review them to make sure I hadn't missed anything. AI sometimes helps me see the problem from another angle. I didn't want to miss that opportunity.
 
 After three minutes, I received feedback that made sense to me.
 
