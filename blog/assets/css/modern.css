@@ -609,6 +609,19 @@ body.blog-modern .article-byline img {
   background: #eaf0f5;
   color: #425c70;
 }
+.article-content .article-aside {
+  margin: 28px 0;
+  padding: 16px 20px;
+  border-left: 3px solid #6b91b0;
+  border-radius: 8px;
+  background: #eaf0f5;
+}
+.article-aside > :first-child {
+  margin-top: 0;
+}
+.article-aside > :last-child {
+  margin-bottom: 0;
+}
 .article-content pre {
   padding: 22px;
   background: #142b3e !important;

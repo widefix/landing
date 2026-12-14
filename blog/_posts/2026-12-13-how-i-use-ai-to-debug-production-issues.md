@@ -6,7 +6,7 @@ tags: [ai, ruby-on-rails, debugging, technical-ownership]
 featured_post: false
 image: how-i-use-ai-to-debug-production-issues.svg
 image_svg: how-i-use-ai-to-debug-production-issues.svg
-modified: 2026-12-14 19:07:38 +0100
+modified: 2026-12-14 19:15:51 +0100
 toc: true
 ---
 
@@ -228,9 +228,9 @@ This section might be of interest only to those who want to know more about "How
 
 ## Conclusion
 
-When I began this blog post, I wanted to share an example of how I use AI in one particular and very specific scenario. The Toptal AI assessment changed how I think. It helped me spot simple ways to improve other people’s workflows. This led to a discussion about how I use AI in my work. I use it to debug issues, manage secrets, set up my local development environment, and write blog posts.
+The Toptal AI assessment changed how I think. When I began this blog post, I wanted to share an example of how I use AI in one particular and very specific scenario. But it ended up expanding into a broader reflection on how AI integrates into my overall workflow.
 
-Today, AI agents are everywhere. They support software development, content creation, personal productivity, and decision-making. Using these tools can boost efficiency and spark innovation. As AI develops, professionals in many fields may find it useful to add AI to their workflows.
+Today, AI agents are everywhere. They support software development, content creation, personal productivity, and decision-making. Using these tools can boost efficiency and spark innovation.
 
 From my experience, effectively using AI means understanding its strengths and limits. It also involves creating workflows that blend human skills with AI capabilities. This approach helps us unlock AI's potential while keeping control and ensuring quality.
 
@@ -240,4 +240,8 @@ I choose to see AI as a powerful tool that complements my skills rather than rep
 
 To put it simply, we build IT products and content for people. Only people can understand other people. Hence, be more human to better understand what you do.
 
+<aside class="article-aside" aria-label="WideFix Rails services" markdown="1">
+
 This is part of what taking technical ownership of an existing Ruby on Rails application looks like at WideFix. We take over apps that already serve customers and maintain them over time. If you're handing over a Rails app, pick a recent production error and walk through where the alert came from, what evidence you checked, and how you knew the fix worked. It's a practical starting point for a [Rails application takeover](/ruby-on-rails-application-takeover).
+
+</aside>
