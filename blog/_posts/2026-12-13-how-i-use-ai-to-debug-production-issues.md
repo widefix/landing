@@ -6,7 +6,7 @@ tags: [ai, ruby-on-rails, debugging, technical-ownership]
 featured_post: false
 image: how-i-use-ai-to-debug-production-issues.svg
 image_svg: how-i-use-ai-to-debug-production-issues.svg
-modified: 2026-12-14 18:52:26 +0100
+modified: 2026-12-14 18:59:38 +0100
 toc: true
 ---
 
@@ -116,6 +116,12 @@ The changes made sense to me. They might be too defensive, and that scenario wil
 
 I committed the changes right from GitHub and requested another review from the bot. Another 3 minutes passed and I receive another round of feedback. This time, the bot flagged that the test could pass without making a Drip request.
 
+<figure class="article-figure">
+  <img src="{{ site.url }}/images/copilot-suggests-to-add-tests-for-the-found-backdoor.jpg" alt="Copilot recommends adding a worker spec for a response containing both duplicate and retryable subscriber errors, so a retryable error cannot be silently suppressed." width="2074" height="1498" loading="lazy">
+  <figcaption>Copilot suggests adding tests for the loophole it found: a response with both duplicate and retryable errors must still raise.</figcaption>
+</figure>
+
+
 This fix popped up after the previous suggestions were applied. Rhetorical question: why not suggest it in the first run? Anyway, I committed the suggestions from the GitHub UI right away. Then I asked the bot to review again. Another 3 minutes passed, and I finally got approval from the bot. By then, CI was already green (yes, we have such fast unit tests).
 
 <figure class="article-figure">
@@ -129,11 +135,11 @@ In the end, here's how I counted the time:
 * 3 rounds of Copilot review at 3 minutes each: 9 minutes.
 * 5 minutes of human review: 2 minutes for the initial review, then 1 minute for each piece of feedback from the bot.
 
-Total: 22 minutes spent using AI on the fix. Whether that's a false victory or not is up to you. For me, the process became more relaxed. That means less brain activity. In my opinion, that may harm "the brain" in the long run. I feel like I need to do more exercises for my brain to stay afloat.
+Total: 22 minutes spent using AI on the fix. Whether that's a false victory or not is up to you. For me, the process became more relaxed. That means less brain activity. In my opinion, that may harm it in the long run. Now I feel like I need to do more other cognitive exercises to stay afloat.
 
-Here's the redacted summary I asked the AI to export in Markdown. It covers the initial fix, before the review rounds above.
+Here's the redacted summary I asked the AI to export in Markdown. It covers the initial fix, before the review rounds above:
 
-<details markdown="1">
+<details markdown="1" style="background-color: #f9f9f9; border: 1px solid #ccc; padding: 10px;cursor: pointer;">
 <summary>Redacted session summary</summary>
 
 **Time and model**
@@ -164,10 +170,7 @@ Investigated a production background-job error: the email-marketing API returned
 **Pull request**
 
 Opened a pull request for the fix. The direct link and repository/account identifiers are omitted from this redacted summary.
-
 </details>
-
-This is part of what taking technical ownership of an existing Ruby on Rails application looks like at WideFix. We take over apps that already serve customers and maintain them over time. If you're handing over a Rails app, pick a recent production error and walk through where the alert came from, what evidence you checked, and how you knew the fix worked. It's a practical starting point for a [Rails application takeover](/ruby-on-rails-application-takeover).
 
 ## A cheat sheet
 
@@ -237,3 +240,5 @@ A key question is what role humans should play in an AI-driven world. While AI e
 I choose to see AI as a powerful tool that complements my skills rather than replaces them. I use AI for repetitive tasks, insights and productivity. I keep critical decisions and creative work in my hands. This balance lets me enjoy AI's benefits. I can still uphold my standards and values.
 
 To put it simply, we build IT products and content for people. Only people can understand other people. Hence, be more human to better understand what you do.
+
+This is part of what taking technical ownership of an existing Ruby on Rails application looks like at WideFix. We take over apps that already serve customers and maintain them over time. If you're handing over a Rails app, pick a recent production error and walk through where the alert came from, what evidence you checked, and how you knew the fix worked. It's a practical starting point for a [Rails application takeover](/ruby-on-rails-application-takeover).
