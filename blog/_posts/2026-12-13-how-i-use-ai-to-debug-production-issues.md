@@ -220,7 +220,7 @@ This section might be of interest only to those who want to know more about "How
 
    For blogging, I also use AI ([Hemingway](https://hemingwayapp.com/)) to help me with grammar and text simplification. Locally, Copilot generates these neat images you see next to each post. It helps me with taking the text content I prepare in Hemingway and turning it into a polished blog post.
 
-   You can observe the results of this process in [this pull request](https://github.com/widefix/landing/pull/83). This is a pull request for this blog post you are currently reading. Funny situation, hah? - The article describes how I use AI to debug production issues, and the pull request shows how AI helps me polish, format, and publish the blog post itself.
+   You can observe the results of this process in [this pull request](https://github.com/widefix/landing/pull/83). This is a pull request for this blog post you are currently reading. Funny situation - the article describes how I use AI to debug production issues, and the pull request shows how AI helps me polish, format, and publish the blog post itself.
 
 ## Conclusion
 
