@@ -83,11 +83,11 @@ export default function ReactNativeAudioMixerPage() {
             </div>
             <figure>
               <video controls playsInline preload="none" poster="/img/react-native-audio-mixer/mixer-explainer-poster.jpg" aria-label="Illustrated walkthrough of synchronized tracks and mixer controls">
-                <source src="/img/react-native-audio-mixer/mixer-explainer.mp4" type="video/mp4" />
+                <source src="/img/react-native-audio-mixer/mixer-explainer-master-emissary.mp4" type="video/mp4" />
                 Your browser does not support HTML video.
               </video>
               <figcaption className="schema-workflow-note">
-                Music adapted from Freesound: bass by <a href="https://freesound.org/people/Spol/sounds/78072/">Spol</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), vocals by <a href="https://freesound.org/people/mushino/sounds/455153/">mushino</a> and keys by <a href="https://freesound.org/people/1LOVE/sounds/825661/">1LOVE</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), and drums by <a href="https://freesound.org/people/RutgerMuller/sounds/463606/">RutgerMuller</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>).
+                Music adapted from <a href="https://freesound.org/people/theDiscoParticipationMatrix/packs/30536/">Master and Emissary stems</a> by theDiscoParticipationMatrix (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
               </figcaption>
             </figure>
           </div>
