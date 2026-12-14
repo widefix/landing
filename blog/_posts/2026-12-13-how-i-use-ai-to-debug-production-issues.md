@@ -6,7 +6,7 @@ tags: [ai, ruby-on-rails, debugging, technical-ownership]
 featured_post: false
 image: how-i-use-ai-to-debug-production-issues.svg
 image_svg: how-i-use-ai-to-debug-production-issues.svg
-modified: 2026-12-14 18:59:38 +0100
+modified: 2026-12-14 19:07:38 +0100
 toc: true
 ---
 
@@ -178,58 +178,57 @@ This section might be of interest only to those who want to know more about "How
 
 1. GitHub Copilot CLI
 
-To run Copilot CLI, I use this command:
+   To run Copilot CLI, I use this command:
 
-```sh
-copilot --allow-all --model fusion
-```
+   ```sh
+   copilot --allow-all --model fusion
+   ```
 
-`--allow-all` means it doesn't ask me to approve commands, which can number in the tens or even hundreds per session. Yes, I understand that it's not safe. But I take that risk to stay productive.
+   `--allow-all` means it doesn't ask me to approve commands, which can number in the tens or even hundreds per session. Yes, I understand that it's not safe. But I take that risk to stay productive.
 
-`--model fusion` is a recent Copilot mode that chooses which model to use based on the prompt. It also saves tokens. My first impression? It's not perfect, but it works well enough. Sometimes, it makes surprising choices, like using MAI Code or older GPT models that fit the tasks. In the session above, I saw it choose MAI Code for analysis and the preliminary fix, then GPT-6 Luna to make a PR. Who knows why, but it worked. I'm also satisfied with the quality of the code that MAI Code initially produced.
+   `--model fusion` is a recent Copilot mode that chooses which model to use based on the prompt. It also saves tokens. My first impression? It's not perfect, but it works well enough. Sometimes, it makes surprising choices, like using MAI Code or older GPT models that fit the tasks. In the session above, I saw it choose MAI Code for analysis and the preliminary fix, then GPT-6 Luna to make a PR. Who knows why, but it worked. I'm also satisfied with the quality of the code that MAI Code initially produced.
 
 2. Keychain for managing secrets
 
-To add an API key, secret, or password locally and securely:
+   To add an API key, secret, or password locally and securely:
 
-```sh
-security add-generic-password -a "$USER" -s "token/secret name" -w
-```
+   ```sh
+   security add-generic-password -a "$USER" -s "token/secret name" -w
+   ```
 
-To delete it:
+   To delete it:
 
-```sh
-security delete-generic-password -a "$USER" -s "token/secret name"
-```
+   ```sh
+   security delete-generic-password -a "$USER" -s "token/secret name"
+   ```
 
-To view it:
+   To view it:
 
-```sh
-security find-generic-password -s "token/secret name" -w
-```
+   ```sh
+   security find-generic-password -s "token/secret name" -w
+   ```
 
-I prefer to prefix token and secret names with the project name and use that project name in the skill description for the context. This helps prevent mixing up skills across projects.
-
+   I prefer to prefix token and secret names with the project name and use that project name in the skill description for the context. This helps prevent mixing up skills across projects.
 
 3. Harness
 
-I also keep a set of global skills in `~/.copilot/skills`. I ask AI to generate them for me. I do that whenever I see how to help AI improve my workflow and become more efficient and knowledgeable. So far, I haven't needed to change anything after adding a skill. So I continue to rely on AI to maintain and expand this set of skills as needed.
+   I also keep a set of global skills in `~/.copilot/skills`. I ask AI to generate them for me. I do that whenever I see how to help AI improve my workflow and become more efficient and knowledgeable. So far, I haven't needed to change anything after adding a skill. So I continue to rely on AI to maintain and expand this set of skills as needed.
 
 4. Local development environment setup
 
-I use iTerm2 as my terminal emulator for local development. It provides a lot of customization options and integrates well with my workflow, including managing multiple sessions, split panes, and keyboard shortcuts.
+   I use iTerm2 as my terminal emulator for local development. It provides a lot of customization options and integrates well with my workflow, including managing multiple sessions, split panes, and keyboard shortcuts.
 
-I use `z` ([zoxide](https://github.com/ajeetdsouza/zoxide)), which allows me to jump to frequently used directories with minimal typing. This significantly speeds up navigation within my projects, especially when working with multiple repositories or deep directory structures.
+   I use `z` ([zoxide](https://github.com/ajeetdsouza/zoxide)), which allows me to jump to frequently used directories with minimal typing. This significantly speeds up navigation within my projects, especially when working with multiple repositories or deep directory structures.
 
 5. Blogging
 
-For blogging, I also use AI ([Hemingway](https://hemingwayapp.com/)) to help me with grammar and text simplification. Locally, Copilot generates these neat images you see next to each post. It helps me with taking the text content I prepare in Hemingway and turning it into a polished blog post.
+   For blogging, I also use AI ([Hemingway](https://hemingwayapp.com/)) to help me with grammar and text simplification. Locally, Copilot generates these neat images you see next to each post. It helps me with taking the text content I prepare in Hemingway and turning it into a polished blog post.
 
-You can observe the results of this process in [this pull request](https://github.com/widefix/landing/pull/83). This is a pull request for this blog post you are currently reading. Funny situation, hah? - The article describes how I use AI to debug production issues, and the pull request shows how AI helps me polish, format, and publish the blog post itself.
+   You can observe the results of this process in [this pull request](https://github.com/widefix/landing/pull/83). This is a pull request for this blog post you are currently reading. Funny situation, hah? - The article describes how I use AI to debug production issues, and the pull request shows how AI helps me polish, format, and publish the blog post itself.
 
 ## Conclusion
 
-When I began this blog post, I wanted to share an example of how I use AI. The Toptal AI assessment changed how I think. It helped me spot simple ways to improve other people’s workflows. This led to a discussion about how I use AI in my work. I use it to debug issues, manage secrets, set up my local development environment, and write blog posts.
+When I began this blog post, I wanted to share an example of how I use AI in one particular and very specific scenario. The Toptal AI assessment changed how I think. It helped me spot simple ways to improve other people’s workflows. This led to a discussion about how I use AI in my work. I use it to debug issues, manage secrets, set up my local development environment, and write blog posts.
 
 Today, AI agents are everywhere. They support software development, content creation, personal productivity, and decision-making. Using these tools can boost efficiency and spark innovation. As AI develops, professionals in many fields may find it useful to add AI to their workflows.
 
