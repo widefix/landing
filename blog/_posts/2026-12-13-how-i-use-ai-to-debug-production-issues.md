@@ -20,7 +20,7 @@ I answered all the questions in the assessment, and I must admit it was not easy
 
 As part of the assessment, there were two ways to show that I use AI in practice. One was to provide certificates. The other was to provide practical examples.
 
-Shame on me, but as of December 11, 2026, I don't have a certificate that directly relates to AI. I've learned about AI through practical use in my daily work and life, or by watching how people around me use it. I also read social media feeds that have recently been full of AI-related content. I take them with some mistrust, though, and choose only what matters to me and my job. Lifelong learning is my main course and my certificate.
+Shame on me, but as of December 14, 2026, I don't have a certificate that directly relates to AI. I've learned about AI through practical use in my daily work and life, or by watching how people around me use it. I also read social media feeds that have recently been full of AI-related content. I take them with some mistrust, though, and choose only what matters to me and my job. Lifelong learning is my main course and my certificate.
 
 > Mastery of reading and writing requires a master. Still, more so life.
 >
