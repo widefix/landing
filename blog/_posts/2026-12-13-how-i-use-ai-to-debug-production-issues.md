@@ -39,7 +39,7 @@ In this post, I want to share a practical example from my daily work. While ther
 
 I mainly maintain applications that run in production and serve real customers. Making mistakes in this environment is not acceptable. Introducing a new workflow to promote AI trends, such as software factories, can be risky. Plus, these solutions can sometimes cost more than labor. That raises another question: what happens next when you fully switch to a software factory and fire everyone around you? I'll leave that question to business owners. As for me, I have an answer: don't let your business fall into a trap.
 
-I believe that production debugging would be a strong example. It allows me to show how AI can work in existing businesses. In my example, AI improves the current workflow. But I admit, that it also enables some further automation. Thus, this suggests the approach may remain effective for some time.
+I believe that production debugging would be a strong example. It allows me to show how AI can work in existing businesses. In my example, AI improves the current workflow. But I admit that it also enables some further automation. Thus, this suggests the approach may remain effective for some time.
 
 Production applications often use application performance monitoring (APM), logging, and error-tracking systems. These tools help run apps smoothly. They are key sources of truth for understanding issues during application runtime. Developers use them to analyze defects or outages and plan fixes properly.
 
@@ -110,7 +110,7 @@ After 3 minutes, I received feedback that made sense to me.
 
 The changes made sense to me. They might be too defensive, and that scenario will probably never arise. Still, in this situation, better safe than sorry.
 
-I committed the changes right from GitHub and requested another review from the bot. Another 3 minutes passed and I receive another round of feedback. This time, the bot flagged that the test could pass without making a Drip request.
+I committed the changes right from GitHub and requested another review from the bot. Another 3 minutes passed and I received another round of feedback. This time, the bot flagged that the test could pass without making a Drip request.
 
 <figure class="article-figure">
   <img src="{{ site.url }}/images/copilot-suggests-to-add-tests-for-the-found-backdoor.jpg" alt="Copilot recommends adding a worker spec for a response containing both duplicate and retryable subscriber errors, so a retryable error cannot be silently suppressed." width="2074" height="1498" loading="lazy">
@@ -118,7 +118,7 @@ I committed the changes right from GitHub and requested another review from the 
 </figure>
 
 
-This fix popped up after the previous suggestions applied. Rhetorical question: why not suggest it in the first run? Anyway, I committed the suggestions from the GitHub UI right away. Then I asked the bot to review again. Another 3 minutes passed, and I finally got approval from the bot. By then, CI was already green (yes, we have such fast unit tests).
+This fix popped up after the previous suggestions were applied. Rhetorical question: why not suggest it in the first run? Anyway, I committed the suggestions from the GitHub UI right away. Then I asked the bot to review again. Another 3 minutes passed, and I finally got approval from the bot. By then, CI was already green (yes, we have such fast unit tests).
 
 <figure class="article-figure">
   <img src="{{ site.url }}/images/production-debugging-copilot-received-approval-from-copilot.png" alt="Received approval from Copilot after the final review." width="2064" height="742" loading="lazy">
