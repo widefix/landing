@@ -590,12 +590,37 @@ body.blog-modern .article-byline img {
   margin: 28px auto;
   border-radius: 8px;
 }
+.article-content .article-figure {
+  margin: 28px 0;
+}
+.article-figure img {
+  margin: 0 auto;
+}
+.article-figure figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
 .article-content blockquote {
   border-left: 3px solid #6b91b0;
   padding: 8px 24px;
   margin: 28px 0;
   background: #eaf0f5;
   color: #425c70;
+}
+.article-content .article-aside {
+  margin: 28px 0;
+  padding: 16px 20px;
+  border-left: 3px solid #6b91b0;
+  border-radius: 8px;
+  background: #eaf0f5;
+}
+.article-aside > :first-child {
+  margin-top: 0;
+}
+.article-aside > :last-child {
+  margin-bottom: 0;
 }
 .article-content pre {
   padding: 22px;
