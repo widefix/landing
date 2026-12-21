@@ -36,7 +36,7 @@ export default function HomePage() {
             <p className="rails-eyebrow">Ruby on Rails application ownership</p>
             <h1>We take ownership of existing <span>Ruby on Rails</span> applications</h1>
 
-            <p className="rails-lead">Need someone to take over and maintain your Rails app reliably?</p>
+            <p className="rails-lead">Need a trusted partner to take over, maintain, and accelerate your Ruby on Rails application? We specialize in seamless codebase takeover, ongoing maintenance, performance optimization, PostgreSQL consulting, and safe upgrades tailored for SaaS founders, CTOs, and product owners.</p>
             <p className="rails-intro">Tell us what’s affecting your customers or holding back your business. We’ll investigate your Rails app, agree on priorities with you, and handle implementation, testing, and release within the agreed scope and budget.</p>
             <div className="rails-actions"><RailsCall /><Link href="#how-we-take-over">How we take over <LinkIndicator /></Link></div>
             <MaintenanceBudgetSummary />
