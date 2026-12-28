@@ -13,7 +13,7 @@ const service: FocusedService = {
   "title": "Ruby on Rails Maintenance & Support Company | WideFix",
   "description": "Ongoing Ruby on Rails maintenance for live SaaS products: production fixes, updates, monitoring and continued development, with agreed support hours and budget.",
   "heading": "Ruby on Rails maintenance and support for existing applications",
-  "intro": "For founders and teams running an existing Rails product: resolve production problems, keep dependencies maintained and deliver the next useful change. WideFix takes technical ownership of inherited applications, with scope, support hours and budget agreed before work begins.",
+  "intro": "For founders, CTOs, and owners of existing Ruby on Rails applications, WideFix offers expert maintenance and support tailored to your SaaS product's needs. We resolve production issues promptly, keep your Ruby, Rails, and gem dependencies secure and up-to-date, and deliver prioritized feature enhancements. Our service includes clear technical ownership of your inherited codebase, with transparent agreements on scope, support hours, and budget before work begins—ensuring predictable costs and reliable delivery aligned with your business priorities.",
   evidencePosition: 'after-hero',
   evidenceEyebrow: 'Client work and independent reviews',
   evidenceHeading: 'Experience maintaining existing Rails applications',
