@@ -102,8 +102,29 @@ const questions: Question[] = [
   },
 ];
 
-export default function RailsFAQ({ detailed = false, pricing = false }: { detailed?: boolean; pricing?: boolean }) {
-  const items = pricing ? questions.flatMap(item => (item === costQuestion ? [item, ...pricingQuestions] : [item])) : questions;
+const introductoryQuestions: Question[] = [
+  {
+    question: 'Can I try WideFix before committing to a monthly plan?',
+    answer: 'Yes. New clients can try one small Rails task for a fixed $200. The offer is available once per client.',
+    detail: 'We agree on the scope before payment.',
+    href: '#try-widefix',
+    linkLabel: 'See how the first task works',
+  },
+  {
+    question: 'What if my task requires more than two hours?',
+    answer: 'We’ll review your request before accepting it. If it’s too large, we’ll suggest a smaller scope or provide a separate estimate. You decide whether to proceed.',
+    detail: 'You can start with an investigation to understand the problem first.',
+  },
+  {
+    question: 'Do I need to sign up for ongoing maintenance afterwards?',
+    answer: 'No. The first task is a standalone service. You decide whether to work with us again.',
+    detail: 'There is no automatic subscription.',
+  },
+];
+
+export default function RailsFAQ({ detailed = false, pricing = false, introductory = false }: { detailed?: boolean; pricing?: boolean; introductory?: boolean }) {
+  const baseItems = pricing ? questions.flatMap(item => (item === costQuestion ? [item, ...pricingQuestions] : [item])) : questions;
+  const items = introductory ? [...introductoryQuestions, ...baseItems] : baseItems;
   return (
     <section className="rails-section rails-tinted rails-faq-section" id="faq" aria-labelledby="rails-faq-title">
       <div className="inner rails-faq-grid">
