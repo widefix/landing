@@ -11,7 +11,7 @@ export default function IntroductoryOffer() {
   return (
     <section className="rails-card rails-maintenance-budget">
       <h2>Try WideFix for $200</h2>
-      <p>New clients can start with one small Rails task. We’ll confirm the scope before you pay. No monthly commitment.</p>
+      <p>Not ready for a monthly commitment? We can start with a single task and agree on the scope before you pay.</p>
       <Link className="rails-text-link" href={href} onClick={() => trackOffer('intro_offer_hero_click')}>
         Tell us about your problem <LinkIndicator />
       </Link>
