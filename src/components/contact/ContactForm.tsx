@@ -1,9 +1,11 @@
 "use client"
 
+import { firstTask, trackOffer } from '@/lib/introOffer'
 import type { ClutchReferral } from '@/lib/clutchReferral'
 import { useState, FormEvent } from 'react'
 
-export default function ContactForm({ referral, estimateMessage }: { referral?: ClutchReferral; estimateMessage?: string }) {
+export default function ContactForm({ referral, estimateMessage, isFirstTask }: { referral?: ClutchReferral; estimateMessage?: string; isFirstTask?: boolean }) {
+  const initialMessage = isFirstTask ? "I'm interested in the $200 introductory offer.\n\nHere's the problem I'd like help with:\n\n" : estimateMessage;
   const [result, setResult] = useState<string>("");
   const [resultType, setResultType] = useState<'success' | 'error' | ''>('');
 
@@ -26,6 +28,7 @@ export default function ContactForm({ referral, estimateMessage }: { referral?: 
         setResultType('success');
         setResult('✅ Thank you! We\'ve received your application details and will get back to you within 24 hours.');
         form.reset();
+        if (isFirstTask) trackOffer('intro_offer_form_submit');
       } else {
         setResultType('error');
         setResult('An error occurred. Please try again later.');
@@ -38,6 +41,7 @@ export default function ContactForm({ referral, estimateMessage }: { referral?: 
 
   return (
     <form onSubmit={onSubmit} className="contact-form">
+      {isFirstTask && <input type="hidden" name="offer" value={firstTask} />}
       {referral && <>
         <input type="hidden" name="utm_source" value="clutch.co" />
         <input type="hidden" name="utm_medium" value="referral" />
@@ -66,7 +70,7 @@ export default function ContactForm({ referral, estimateMessage }: { referral?: 
         <div className="form-row">
           <div className="form-field full-width">
             <label htmlFor="message" className="form-label">Application Details</label>
-            <textarea key={estimateMessage ?? 'blank'} id="message" name="message" className="form-textarea" rows={estimateMessage ? 10 : 4} defaultValue={estimateMessage} placeholder={`Tell us about your ${referral?.focus ?? 'Rails application'}, current challenges, and what you want to build next...`}></textarea>
+            <textarea key={initialMessage ?? 'blank'} id="message" name="message" className="form-textarea" rows={estimateMessage ? 10 : isFirstTask ? 6 : 4} defaultValue={initialMessage} placeholder={`Tell us about your ${referral?.focus ?? 'Rails application'}, current challenges, and what you want to build next...`}></textarea>
           </div>
         </div>
 
