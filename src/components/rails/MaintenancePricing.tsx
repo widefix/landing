@@ -1,3 +1,4 @@
+import { FirstTaskPricing } from './IntroductoryOffer';
 import Link from 'next/link';
 import LinkIndicator from '@/components/LinkIndicator';
 import SituationIcon from './SituationIcon';
@@ -16,9 +17,11 @@ export default function MaintenancePricing() {
     <section className="rails-section rails-tinted" id="pricing" aria-labelledby="maintenance-pricing-title">
       <div className="inner">
         <p className="rails-eyebrow">Pricing</p>
-        <h2 id="maintenance-pricing-title">Starting prices for Rails maintenance</h2>
+        <h2 id="maintenance-pricing-title">Rails maintenance pricing</h2>
+        <FirstTaskPricing />
+        <h3>Ongoing maintenance plans</h3>
         <p className="rails-intro">
-          WideFix prices team capacity in hours, in USD. Senior developers start from ${defaultRates.developer} per hour and a solutions architect is ${defaultRates.architect} per hour.
+          For ongoing work, we estimate team capacity using hourly rates in USD. Senior developers start at ${defaultRates.developer} per hour and a solutions architect is ${defaultRates.architect} per hour.
           The monthly plans include a {exampleArchitectShare}% architect share; the weekly examples use 12% at 25 hours and 10% at 40 hours. Architect time is included in the stated hours and costs.
         </p>
         <div id="maintenance-budgets" className="rails-pricing-table-wrap" role="region" aria-labelledby="maintenance-budgets-caption" tabIndex={0}>
@@ -44,7 +47,7 @@ export default function MaintenancePricing() {
           ))}
         </div>
         <div className="rails-card rails-pricing-terms">
-          <h3>Terms that apply to every plan</h3>
+          <h3>Terms for ongoing maintenance</h3>
           <ul className="rails-service-list">
             <li>Extra hours need your approval before we go over the agreed capacity.</li>
             <li>Unused hours are credited as a proportional discount on your next invoice.</li>
@@ -54,7 +57,7 @@ export default function MaintenancePricing() {
             <li>Planning, investigation, testing and deployment count toward the hours.</li>
           </ul>
         </div>
-        <p className="rails-intro">These are planning figures, not quotes. Prices are current as of {pricesAsOf} and may change; rates are agreed before work begins. The final scope depends on your application&apos;s condition, support needs and development priorities.</p>
+        <p className="rails-intro">Monthly and weekly budgets are estimates. Prices are current as of {pricesAsOf} and may change; rates are agreed before work begins. The final scope depends on your application&apos;s condition, support needs and development priorities.</p>
         <div className="rails-actions">
           <Link href="/team-cost-calculator">Open the team cost calculator <LinkIndicator /></Link>
           <Link href="/blog/ruby-on-rails-maintenance-cost/">Read how to scope a Rails maintenance budget <LinkIndicator /></Link>
