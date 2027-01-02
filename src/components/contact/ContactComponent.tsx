@@ -5,25 +5,25 @@ import ClientTrust from '@/components/rails/ClientTrust'
 import ClutchAwards from '@/components/rails/ClutchAwards'
 import ClutchWidget from '@/components/ClutchWidget'
 
-export default function ContactComponent({ referral, estimateMessage }: { referral?: ClutchReferral; estimateMessage?: string }) {
+export default function ContactComponent({ referral, estimateMessage, isFirstTask }: { referral?: ClutchReferral; estimateMessage?: string; isFirstTask?: boolean }) {
   return (
     <>
       <section className="rails-section rails-hero contact-hero" id="contact">
         <div className="inner contact-hero-grid">
           <div className="contact-hero-copy">
             <p className="rails-eyebrow">{referral ? referral.label : 'Your application, a clear next step'}</p>
-            <h1>Let&apos;s talk about your <span>{referral?.focus ?? 'Rails application'}</span></h1>
+            {isFirstTask ? <h1>Tell us about your <span>first task</span></h1> : <h1>Let&apos;s talk about your <span>{referral?.focus ?? 'Rails application'}</span></h1>}
             <p className="hero-description">
-              {referral?.description ?? "Tell us where your application stands today, what needs attention and what you want to build next. We’ll discuss a practical path for handover, maintenance and ongoing development."}
+              {isFirstTask ? "Describe the problem you’d like us to solve. We’ll confirm whether it fits our $200 introductory offer before you pay." : referral?.description ?? "Tell us where your application stands today, what needs attention and what you want to build next. We’ll discuss a practical path for handover, maintenance and ongoing development."}
             </p>
             <ClutchAwards />
           </div>
           <div className="contact-form-container" aria-labelledby="contact-form-title">
             <div className="form-header">
-              <h2 id="contact-form-title">Tell us about your application</h2>
-              <p>{estimateMessage ? 'Your estimate is already in the message below. Add details about your application and priorities.' : referral ? `Share your goals, current setup and priorities for your ${referral.focus}.` : 'Share your current setup, priorities and any handover concerns.'}</p>
+              <h2 id="contact-form-title">{isFirstTask ? 'Describe your task' : 'Tell us about your application'}</h2>
+              <p>{isFirstTask ? 'New clients can request one task of up to two hours. Tell us what’s happening and what outcome you need.' : estimateMessage ? 'Your estimate is already in the message below. Add details about your application and priorities.' : referral ? `Share your goals, current setup and priorities for your ${referral.focus}.` : 'Share your current setup, priorities and any handover concerns.'}</p>
             </div>
-            <div className="modern-form"><ContactForm referral={referral} estimateMessage={estimateMessage} /></div>
+            <div className="modern-form"><ContactForm isFirstTask={isFirstTask} referral={referral} estimateMessage={estimateMessage} /></div>
           </div>
         </div>
       </section>

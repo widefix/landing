@@ -1,3 +1,4 @@
+import IntroductoryOffer, { FirstTaskSteps } from '@/components/rails/IntroductoryOffer';
 import ClutchReferralRedirect from '@/components/ClutchReferralRedirect';
 import CommunityRecognition from '@/components/rails/CommunityRecognition';
 import MaintenanceBudgetSummary from '@/components/rails/MaintenanceBudgetSummary';
@@ -40,6 +41,7 @@ export default function HomePage() {
             <p className="rails-intro">Tell us what’s affecting your customers or holding back your business. We’ll investigate your Rails app, agree on priorities with you, and handle implementation, testing, and release within the agreed scope and budget.</p>
             <div className="rails-actions"><RailsCall /><Link href="#how-we-take-over">How we take over <LinkIndicator /></Link></div>
             <MaintenanceBudgetSummary />
+            <IntroductoryOffer />
           </div>
           <div className="rails-hero-aside">
 
@@ -111,6 +113,7 @@ export default function HomePage() {
           <RailsCall>Discuss your starting point</RailsCall>
         </div>
       </section>
+      <FirstTaskSteps />
       <OwnershipProcess />
       <section className="rails-section" id="services">
         <div className="inner">
@@ -337,7 +340,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      <RailsFAQ pricing />
+      <RailsFAQ pricing introductory />
       <OwnershipCTA />
     </main>
   );
