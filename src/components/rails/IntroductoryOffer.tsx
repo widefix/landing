@@ -19,6 +19,22 @@ export default function IntroductoryOffer() {
   );
 }
 
+export function FirstTaskPricing() {
+  return (
+    <article className="rails-card rails-pricing-terms">
+      <div className="rails-situation-heading">
+        <SituationIcon kind="review" />
+        <h3>One Rails task for $200 USD</h3>
+      </div>
+      <p>This fixed price is available once per new client, with no monthly commitment. A senior Rails engineer spends up to two hours on one task, such as investigating a production error, optimizing a SQL query or reviewing a pull request.</p>
+      <p>We’ll agree on the deliverable before you pay. If the task is too large, we’ll suggest a smaller first step or give you a separate estimate.</p>
+      <Link className="rails-text-link" href={href} onClick={() => trackOffer('intro_offer_pricing_click')}>
+        Describe your first task <LinkIndicator />
+      </Link>
+    </article>
+  );
+}
+
 export function FirstTaskSteps() {
   return (
     <section className="rails-section rails-tinted" id="try-widefix" aria-labelledby="first-task-title">
